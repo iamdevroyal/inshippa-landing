@@ -30,8 +30,8 @@ const emit = defineEmits<{
           <span>Get Started</span>
           <ArrowRight class="h-4 w-4" />
         </ActionButton>
-        <ActionButton variant="secondary" size="lg" href="#platform">
-          Explore Inshippa
+        <ActionButton variant="secondary" size="lg" to="/platform">
+          Explore the Platform
         </ActionButton>
       </div>
 

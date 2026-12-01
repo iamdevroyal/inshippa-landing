@@ -1,10 +1,12 @@
 <script setup lang="ts">
 import { computed } from 'vue'
+import { RouterLink } from 'vue-router'
 
 const props = withDefaults(
   defineProps<{
     variant?: 'primary' | 'secondary'
     href?: string
+    to?: string
     type?: 'button' | 'submit'
     size?: 'md' | 'lg'
   }>(),
@@ -26,7 +28,10 @@ const classes = computed(() => [
 </script>
 
 <template>
-  <a v-if="href" :href="href" :class="classes" @click="emit('click', $event)">
+  <RouterLink v-if="to" :to="to" :class="classes" @click="emit('click', $event)">
+    <slot />
+  </RouterLink>
+  <a v-else-if="href" :href="href" :class="classes" @click="emit('click', $event)">
     <slot />
   </a>
   <button v-else :type="type" :class="classes" @click="emit('click', $event)">

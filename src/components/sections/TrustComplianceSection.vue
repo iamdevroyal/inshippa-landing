@@ -34,8 +34,8 @@ function getIcon(name: string) {
           eligibility—paired with connected documents and status visibility at every step.
         </p>
         <div class="mt-7">
-          <ActionButton variant="primary" href="#how-it-works">
-            <span>See How Workflow Works</span>
+          <ActionButton variant="primary" to="/trust">
+            <span>Explore Trust & Security</span>
             <ArrowRight class="h-4 w-4" />
           </ActionButton>
         </div>

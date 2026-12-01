@@ -38,8 +38,8 @@ const selectedPreset = computed(
         </p>
 
         <div class="shrink-0">
-          <ActionButton variant="primary" href="#how-it-works">
-            <span>See Trade Workflow</span>
+          <ActionButton variant="primary" to="/global-trade">
+            <span>Explore Global Trade</span>
             <ArrowRight class="h-4 w-4" />
           </ActionButton>
         </div>

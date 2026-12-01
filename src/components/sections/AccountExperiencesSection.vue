@@ -95,9 +95,9 @@ const { setRevealRef, isRevealed } = useScrollReveal()
           <div class="mt-8">
             <ActionButton
               variant="primary"
-              @click="emit('openAuth', 'signup', exp.type)"
+              :to="exp.type === 'personal' ? '/solutions/personal' : '/solutions/business'"
             >
-              <span>{{ exp.ctaLabel }}</span>
+              <span>{{ exp.type === 'personal' ? 'Explore Personal' : 'Explore Business' }}</span>
               <ArrowRight class="h-4 w-4" />
             </ActionButton>
           </div>

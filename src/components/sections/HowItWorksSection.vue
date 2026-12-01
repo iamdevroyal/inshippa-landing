@@ -86,8 +86,8 @@ function nextStep() {
         </div>
 
         <div class="mt-8 hidden md:block">
-          <ActionButton variant="primary" size="lg" @click="emit('openAuth', 'signup')">
-            <span>Get Started</span>
+          <ActionButton variant="primary" size="lg" to="/platform/trade-management">
+            <span>See How It Works</span>
             <ArrowRight class="h-4 w-4" />
           </ActionButton>
         </div>

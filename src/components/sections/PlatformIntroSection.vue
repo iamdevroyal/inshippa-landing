@@ -1,7 +1,8 @@
 <script setup lang="ts">
-import { CheckCircle2, FolderKanban, Layers, Lock, Users, Wallet } from 'lucide-vue-next'
+import { ArrowRight, CheckCircle2, FolderKanban, Layers, Lock, Users, Wallet } from 'lucide-vue-next'
 import { PLATFORM_BENTO_CARDS } from '@/data/landingContent'
 import { useScrollReveal } from '@/composables/useScrollReveal'
+import ActionButton from '@/components/buttons/ActionButton.vue'
 
 const { setRevealRef, isRevealed } = useScrollReveal()
 
@@ -171,6 +172,13 @@ function cardClass(variant: string) {
             </p>
           </div>
         </article>
+      </div>
+
+      <div class="mt-7 flex justify-start">
+        <ActionButton variant="primary" size="lg" to="/platform">
+          <span>Explore the Platform</span>
+          <ArrowRight class="h-4 w-4" />
+        </ActionButton>
       </div>
     </div>
   </section>

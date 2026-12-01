@@ -32,7 +32,7 @@ const { setRevealRef, isRevealed } = useScrollReveal()
           <span>Get Started</span>
           <ArrowRight class="h-4 w-4" />
         </ActionButton>
-        <ActionButton variant="secondary" size="lg" @click="emit('openContact')">
+        <ActionButton variant="secondary" size="lg" to="/contact">
           <MessageSquare class="h-4 w-4" />
           <span>Talk to Our Team</span>
         </ActionButton>

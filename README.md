@@ -5,6 +5,7 @@ Official public marketing website for **Inshippa** (*Your Gateway to Global Trad
 ## Stack
 
 - **Vue 3** (`<script setup lang="ts">`)
+- **Vue Router** (`vue-router` — 18 dedicated marketing, product, resource, and legal routes)
 - **TypeScript**
 - **Vite**
 - **Tailwind CSS v4** (`@tailwindcss/vite`)

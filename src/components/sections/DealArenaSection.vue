@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import { Eye, EyeOff, GitFork, Lock, Split } from 'lucide-vue-next'
-import { DEAL_ARENA_LANES } from '@/data/landingContent'
 import { useScrollReveal } from '@/composables/useScrollReveal'
+import { ArrowRight, Eye, EyeOff, GitFork, Lock, Split } from 'lucide-vue-next'
+import { DEAL_ARENA_LANES } from '@/data/landingContent'
+import ActionButton from '@/components/buttons/ActionButton.vue'
 
 const { setRevealRef, isRevealed } = useScrollReveal()
 const perspective = ref<'buyer' | 'supplier'>('buyer')
@@ -190,6 +191,10 @@ const perspective = ref<'buyer' | 'supplier'>('buyer')
               fulfilment logs—never a public bidding marketplace.
             </p>
           </div>
+          <ActionButton variant="primary" to="/platform/deal-arena" class="shrink-0">
+            <span>Explore Deal Arena</span>
+            <ArrowRight class="h-4 w-4" />
+          </ActionButton>
         </div>
       </div>
     </div>
