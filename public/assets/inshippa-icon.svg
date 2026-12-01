@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-label="Inshippa globe mark">
+  <defs>
+    <radialGradient id="inshippa-icon-globe" cx="38%" cy="30%" r="74%">
+      <stop offset="0" stop-color="#22C49A"/>
+      <stop offset="0.45" stop-color="#096B64"/>
+      <stop offset="0.82" stop-color="#043036"/>
+      <stop offset="1" stop-color="#02191D"/>
+    </radialGradient>
+    <linearGradient id="inshippa-icon-land" x1="0.15" y1="0.15" x2="0.85" y2="0.9">
+      <stop offset="0" stop-color="#C6FF84"/>
+      <stop offset="0.52" stop-color="#6FE87B"/>
+      <stop offset="1" stop-color="#1E9B72"/>
+    </linearGradient>
+    <linearGradient id="inshippa-icon-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A8FF70" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#24C89A" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#063C3C" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="inshippa-icon-upper-arc" x1="0" y1="0.8" x2="1" y2="0.1">
+      <stop offset="0" stop-color="#3FE07A"/>
+      <stop offset="0.45" stop-color="#9EFF59"/>
+      <stop offset="0.82" stop-color="#64E46E"/>
+      <stop offset="1" stop-color="#19966E"/>
+    </linearGradient>
+    <linearGradient id="inshippa-icon-main-swoosh" x1="0" y1="0.7" x2="1" y2="0.2">
+      <stop offset="0" stop-color="#9EFF59"/>
+      <stop offset="0.38" stop-color="#76EE63"/>
+      <stop offset="0.75" stop-color="#8EF862"/>
+      <stop offset="1" stop-color="#B4FF6E"/>
+    </linearGradient>
+    <linearGradient id="inshippa-icon-lower-arc" x1="0" y1="0.4" x2="1" y2="0.6">
+      <stop offset="0" stop-color="#28DA82"/>
+      <stop offset="0.55" stop-color="#0EA885"/>
+      <stop offset="1" stop-color="#054C52"/>
+    </linearGradient>
+    <clipPath id="inshippa-icon-clip">
+      <circle cx="256" cy="252" r="156"/>
+    </clipPath>
+  </defs>
+
+  <!-- Lower rear orbital ribbon (tucks behind globe at right) -->
+  <path d="M114 366 C158 430 256 444 334 404 C394 374 428 310 416 232 C412 260 398 318 352 356 C290 406 196 404 136 356 Z" fill="url(#inshippa-icon-lower-arc)"/>
+
+  <!-- Upper-left crescent orbital ribbon -->
+  <path d="M84 288 C62 204 98 112 180 78 C248 48 322 68 368 112 C320 88 252 80 194 106 C126 136 98 210 104 282 Z" fill="url(#inshippa-icon-upper-arc)"/>
+  <!-- Delicate outer lime highlight thread -->
+  <path d="M58 286 C48 214 74 146 126 108" fill="none" stroke="#9CFF5C" stroke-width="4.5" stroke-linecap="round" opacity="0.88"/>
+
+  <!-- Globe sphere -->
+  <circle cx="256" cy="252" r="156" fill="url(#inshippa-icon-globe)"/>
+
+  <!-- Latitude / longitude grid -->
+  <g clip-path="url(#inshippa-icon-clip)" fill="none" stroke="#7CEFD0" stroke-opacity="0.22" stroke-width="1.8">
+    <ellipse cx="256" cy="252" rx="48" ry="156"/>
+    <ellipse cx="256" cy="252" rx="100" ry="156"/>
+    <ellipse cx="256" cy="252" rx="138" ry="156"/>
+    <path d="M100 252 Q256 274 412 252"/>
+    <path d="M110 194 Q256 216 402 194"/>
+    <path d="M126 142 Q256 164 386 142"/>
+    <path d="M110 310 Q256 332 402 310"/>
+    <path d="M132 360 Q256 380 380 360"/>
+  </g>
+
+  <!-- Detailed continents -->
+  <g clip-path="url(#inshippa-icon-clip)" fill="url(#inshippa-icon-land)" opacity="0.94">
+    <!-- Europe & British Isles -->
+    <path d="M196 138 L205 130 L212 135 L208 145 L199 148 Z M184 139 L191 136 L193 144 L186 146 Z"/>
+    <path d="M192 174 L196 162 L211 159 L219 146 L232 142 L242 126 L260 112 L278 115 L270 130 L256 136 L252 148 L266 144 L282 148 L286 164 L276 172 L262 170 L255 178 L244 168 L234 172 L226 165 L214 167 L203 177 Z"/>
+    <!-- Africa & Madagascar -->
+    <path d="M188 184 L208 181 L226 187 L246 187 L262 195 L274 222 L286 244 L305 244 L296 266 L282 280 L282 302 L268 324 L256 346 L241 350 L234 328 L231 304 L224 282 L218 262 L202 257 L182 252 L170 236 L169 216 L181 200 Z"/>
+    <path d="M291 306 L299 302 L301 322 L292 332 L287 322 Z"/>
+    <!-- Middle East, Asia & India -->
+    <path d="M276 180 L294 176 L310 184 L322 174 L344 168 L368 158 L392 162 L408 178 L402 204 L388 214 L375 232 L364 252 L352 246 L346 226 L334 218 L324 224 L315 234 L296 240 L283 222 L275 198 Z"/>
+    <path d="M286 154 L310 132 L344 122 L382 128 L404 148 L390 160 L356 164 L320 170 L294 172 Z"/>
+    <!-- South America partial edge -->
+    <path d="M100 280 L118 292 L128 318 L118 344 L102 356 Z"/>
+  </g>
+
+  <!-- Subtle glossy sphere rim highlight -->
+  <circle cx="256" cy="252" r="155" fill="none" stroke="url(#inshippa-icon-rim)" stroke-width="2.5"/>
+
+  <!-- Main diagonal foreground swoosh with integrated crisp arrowhead -->
+  <path d="M46 250 C52 310 106 336 186 318 C274 298 358 238 426 162 L408 144 L488 116 L454 194 L438 178 C368 268 272 344 176 362 C82 380 34 330 46 250 Z" fill="url(#inshippa-icon-main-swoosh)"/>
+</svg>
