@@ -12,20 +12,20 @@ const emit = defineEmits<{
 </script>
 
 <template>
-  <section id="top" class="rounded-section hero-radial-bg relative text-white">
+  <section id="top" class="rounded-section hero-radial-bg relative overflow-hidden text-white">
     <SiteHeader @open-auth="emit('openAuth', $event)" />
 
-    <div class="mx-auto max-w-[1385px] px-4 pb-6 pt-12 text-center md:px-12 md:pb-10 md:pt-16">
+    <div class="mx-auto max-w-[1385px] px-4 pb-6 pt-8 text-center md:px-10 md:pb-8 md:pt-12">
       <h1 class="type-display mx-auto max-w-[780px] text-white">
         YOUR GATEWAY TO<br />GLOBAL TRADE.
       </h1>
 
-      <p class="type-hero-subtitle mx-auto mt-5 max-w-[680px] text-[#b1debe]">
+      <p class="type-hero-subtitle mx-auto mt-4 max-w-[680px] text-[#b1debe]">
         Connect with suppliers, organise international purchases and manage cross-border trade
         payments through one connected platform.
       </p>
 
-      <div class="relative z-20 mt-7 flex flex-wrap items-center justify-center gap-3 md:mt-8">
+      <div class="relative z-20 mt-6 flex flex-wrap items-center justify-center gap-3 md:mt-7">
         <ActionButton variant="primary" size="lg" @click="emit('openAuth', 'signup')">
           <span>Get Started</span>
           <ArrowRight class="h-4 w-4" />
@@ -34,15 +34,17 @@ const emit = defineEmits<{
           Explore the Platform
         </ActionButton>
       </div>
+    </div>
 
-      <!-- Globe Visual + Frosted Capability Cards anchored across lower hero -->
-      <div class="relative mt-4 md:mt-6">
-        <GlobeVideo />
+    <!-- Full-width hero globe stage + capability cards overlaid across lower globe (Neema proportions) -->
+    <div class="relative -mt-2 md:-mt-4">
+      <GlobeVideo mode="hero" />
 
-        <div
-          id="global-reach"
-          class="relative z-10 -mt-6 grid grid-cols-2 gap-3 text-left md:-mt-10 md:gap-4 lg:-mt-16 lg:grid-cols-4"
-        >
+      <div
+        id="global-reach"
+        class="relative z-20 mx-auto -mt-28 max-w-[1385px] px-4 pb-6 text-left sm:-mt-32 md:-mt-40 md:px-10 md:pb-8 lg:-mt-44"
+      >
+        <div class="grid grid-cols-2 gap-3 md:gap-4 lg:grid-cols-4">
           <CapabilityStatCard
             v-for="card in HERO_CAPABILITY_CARDS"
             :key="card.id"
