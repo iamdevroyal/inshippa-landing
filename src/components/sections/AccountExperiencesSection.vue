@@ -16,7 +16,7 @@ const { setRevealRef, isRevealed } = useScrollReveal()
     id="experiences"
     :ref="setRevealRef"
     :data-revealed="isRevealed"
-    class="reveal-section px-2 py-4 md:px-6"
+    class="reveal-section scroll-mt-24 px-2 py-4 md:scroll-mt-28 md:px-6"
   >
     <div class="mx-auto max-w-[1340px]">
       <div class="max-w-[760px]">

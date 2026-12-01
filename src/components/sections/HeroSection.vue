@@ -25,7 +25,7 @@ const emit = defineEmits<{
         payments through one connected platform.
       </p>
 
-      <div class="mt-7 flex flex-wrap items-center justify-center gap-3 md:mt-8">
+      <div class="relative z-20 mt-7 flex flex-wrap items-center justify-center gap-3 md:mt-8">
         <ActionButton variant="primary" size="lg" @click="emit('openAuth', 'signup')">
           <span>Get Started</span>
           <ArrowRight class="h-4 w-4" />
@@ -41,7 +41,7 @@ const emit = defineEmits<{
 
         <div
           id="global-reach"
-          class="relative z-10 -mt-12 grid grid-cols-2 gap-3 text-left md:-mt-24 md:grid-cols-4 md:gap-4"
+          class="relative z-10 -mt-6 grid grid-cols-2 gap-3 text-left md:-mt-10 md:gap-4 lg:-mt-16 lg:grid-cols-4"
         >
           <CapabilityStatCard
             v-for="card in HERO_CAPABILITY_CARDS"

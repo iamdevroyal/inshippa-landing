@@ -13,7 +13,7 @@ const perspective = ref<'buyer' | 'supplier'>('buyer')
     id="deal-arena"
     :ref="setRevealRef"
     :data-revealed="isRevealed"
-    class="reveal-section rounded-section bg-[#032329] px-5 py-12 text-white md:px-12 md:py-16"
+    class="reveal-section rounded-section scroll-mt-24 bg-[#032329] px-5 py-12 text-white md:scroll-mt-28 md:px-12 md:py-16"
     style="
       background-image: radial-gradient(
         ellipse 60% 50% at 50% 0%,

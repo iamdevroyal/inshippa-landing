@@ -18,7 +18,7 @@ const selectedPreset = computed(
     id="global-trade"
     :ref="setRevealRef"
     :data-revealed="isRevealed"
-    class="reveal-section rounded-section relative overflow-hidden bg-[#032329] px-5 py-12 text-white md:px-12 md:py-16"
+    class="reveal-section rounded-section relative scroll-mt-24 overflow-hidden bg-[#032329] px-5 py-12 text-white md:scroll-mt-28 md:px-12 md:py-16"
     style="
       background-image:
         radial-gradient(circle at 82% 24%, rgba(32, 214, 155, 0.2) 0%, rgba(3, 35, 41, 0) 52%),

@@ -16,7 +16,7 @@ const { setRevealRef, isRevealed } = useScrollReveal()
     id="get-started"
     :ref="setRevealRef"
     :data-revealed="isRevealed"
-    class="reveal-section rounded-section hero-radial-bg px-6 py-14 text-center text-white md:px-12 md:py-20"
+    class="reveal-section rounded-section hero-radial-bg scroll-mt-24 px-6 py-14 text-center text-white md:scroll-mt-28 md:px-12 md:py-20"
   >
     <div class="mx-auto max-w-[780px]">
       <h2 class="type-display-closing text-white">

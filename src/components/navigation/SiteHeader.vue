@@ -22,6 +22,7 @@ const isScrolled = ref(false)
 const isPlatformOpen = ref(false)
 const isMobileMenuOpen = ref(false)
 let closeTimer: number | null = null
+let hoverOpenedAt = 0
 
 const iconMap = {
   network: Network,
@@ -45,7 +46,18 @@ function openPlatformMenu() {
     window.clearTimeout(closeTimer)
     closeTimer = null
   }
+  if (!isPlatformOpen.value) {
+    hoverOpenedAt = Date.now()
+  }
   isPlatformOpen.value = true
+}
+
+function togglePlatformClick() {
+  // Prevent @mouseenter + immediate @click from cancelling each other out
+  if (isPlatformOpen.value && Date.now() - hoverOpenedAt < 400) {
+    return
+  }
+  isPlatformOpen.value = !isPlatformOpen.value
 }
 
 function scheduleClosePlatformMenu() {
@@ -88,6 +100,7 @@ const stickyNavClasses = computed(() =>
       <img
         src="/assets/inshippa-logo-horizontal.svg"
         alt="Inshippa"
+        decoding="sync"
         class="h-8 w-auto md:h-10"
       />
     </a>
@@ -107,7 +120,7 @@ const stickyNavClasses = computed(() =>
           class="type-nav inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-white/90 transition hover:bg-white/10 hover:text-white"
           :aria-expanded="isPlatformOpen"
           aria-controls="platform-mega-menu"
-          @click="isPlatformOpen = !isPlatformOpen"
+          @click="togglePlatformClick"
         >
           <span>{{ item.label }}</span>
           <ChevronDown

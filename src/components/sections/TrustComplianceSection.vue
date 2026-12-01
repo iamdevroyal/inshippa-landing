@@ -23,7 +23,7 @@ function getIcon(name: string) {
     id="trust"
     :ref="setRevealRef"
     :data-revealed="isRevealed"
-    class="reveal-section px-2 py-4 md:px-6"
+    class="reveal-section scroll-mt-24 px-2 py-4 md:scroll-mt-28 md:px-6"
   >
     <div class="mx-auto grid max-w-[1340px] grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
       <!-- Left intro column (Neema Security at the Core layout) -->

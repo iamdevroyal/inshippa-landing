@@ -33,7 +33,7 @@ function cardClass(variant: string) {
     id="platform"
     :ref="setRevealRef"
     :data-revealed="isRevealed"
-    class="reveal-section space-y-6 md:space-y-8"
+    class="reveal-section scroll-mt-24 space-y-6 md:scroll-mt-28 md:space-y-8"
   >
     <!-- Subtle capability ribbon matching Neema's rounded dark strip -->
     <div

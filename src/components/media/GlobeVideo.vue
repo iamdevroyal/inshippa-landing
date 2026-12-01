@@ -4,6 +4,7 @@ import { useAccessibility } from '@/composables/useAccessibility'
 
 const { reducedMotion } = useAccessibility()
 const videoEl = ref<HTMLVideoElement | null>(null)
+const videoReady = ref(false)
 const systemReduced = ref(false)
 let mql: MediaQueryList | null = null
 
@@ -14,7 +15,7 @@ function syncPlayback() {
     el.pause()
   } else {
     el.play().catch(() => {
-      // Ignore browser autoplay restrictions if blocked; poster remains visible.
+      // Poster image underneath remains visible if autoplay is blocked.
     })
   }
 }
@@ -41,42 +42,48 @@ onBeforeUnmount(() => {
 </script>
 
 <template>
-  <div class="relative mx-auto w-full max-w-[920px] select-none">
-    <!-- Static fallback when reduced-motion is preferred -->
+  <div
+    class="relative mx-auto aspect-video w-full max-w-[900px] select-none overflow-hidden"
+    style="
+      -webkit-mask-image: radial-gradient(
+        ellipse 58% 60% at 50% 50%,
+        #000000 58%,
+        rgba(0, 0, 0, 0.55) 78%,
+        transparent 98%
+      );
+      mask-image: radial-gradient(
+        ellipse 58% 60% at 50% 50%,
+        #000000 58%,
+        rgba(0, 0, 0, 0.55) 78%,
+        transparent 98%
+      );
+    "
+  >
+    <!-- Guaranteed 16:9 poster layer so hero height never collapses before video decodes -->
     <img
-      v-if="reducedMotion || systemReduced"
       src="/videos/inshippa-globe-poster.webp"
       alt="Inshippa global trade globe showing cross-border supplier, document and currency routes"
-      class="mx-auto block h-auto w-full object-contain"
+      decoding="sync"
+      class="absolute inset-0 h-full w-full object-contain"
     />
+
     <video
-      v-else
+      v-if="!(reducedMotion || systemReduced)"
       ref="videoEl"
       autoplay
       muted
       loop
       playsinline
-      preload="metadata"
+      preload="auto"
       poster="/videos/inshippa-globe-poster.webp"
       aria-label="Animated 3D globe showing cross-border trade, currency and document workflows across global hubs"
-      class="mx-auto block h-auto w-full object-contain"
+      class="relative z-10 h-full w-full object-contain transition-opacity duration-300"
+      :class="videoReady ? 'opacity-100' : 'opacity-0'"
+      @loadeddata="videoReady = true"
+      @canplay="videoReady = true"
     >
       <source src="/videos/inshippa-globe.webm" type="video/webm" />
       <source src="/videos/inshippa-globe.mp4" type="video/mp4" />
     </video>
-
-    <!-- Soft radial edge vignette blending the video seamlessly into #032329 -->
-    <div
-      aria-hidden="true"
-      class="pointer-events-none absolute inset-0"
-      style="
-        background: radial-gradient(
-          ellipse 64% 64% at 50% 50%,
-          rgba(3, 35, 41, 0) 56%,
-          rgba(3, 35, 41, 0.72) 82%,
-          rgba(3, 35, 41, 1) 100%
-        );
-      "
-    />
   </div>
 </template>
