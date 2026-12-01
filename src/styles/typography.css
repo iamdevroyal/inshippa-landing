@@ -1,0 +1,144 @@
+/* Typography Roles & Responsive Scale
+   Grounded in neema-typography.json (@media min-width: 48rem / 768px)
+*/
+
+.type-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  line-height: 0.92;
+  letter-spacing: 0.01em;
+  font-size: calc(3rem * var(--a11y-text-scale)); /* 48px mobile */
+}
+
+@media (min-width: 48rem) {
+  .type-display {
+    font-size: calc(4.75rem * var(--a11y-text-scale)); /* 76px tablet */
+  }
+}
+
+@media (min-width: 64rem) {
+  .type-display {
+    font-size: calc(5.625rem * var(--a11y-text-scale)); /* 90px desktop */
+  }
+}
+
+.type-display-closing {
+  font-family: var(--font-display);
+  font-weight: 400;
+  text-transform: uppercase;
+  line-height: 0.94;
+  letter-spacing: 0.01em;
+  font-size: calc(2.625rem * var(--a11y-text-scale));
+}
+
+@media (min-width: 48rem) {
+  .type-display-closing {
+    font-size: calc(4.25rem * var(--a11y-text-scale));
+  }
+}
+
+.type-h2 {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-size: calc(1.75rem * var(--a11y-text-scale)); /* 28px mobile */
+}
+
+@media (min-width: 48rem) {
+  .type-h2 {
+    font-size: calc(2.5rem * var(--a11y-text-scale)); /* 40px desktop */
+  }
+}
+
+.type-h3-dark {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  font-size: calc(1.25rem * var(--a11y-text-scale)); /* 20px mobile */
+}
+
+@media (min-width: 48rem) {
+  .type-h3-dark {
+    font-size: calc(2rem * var(--a11y-text-scale)); /* 32px desktop */
+  }
+}
+
+.type-h3-card {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  font-size: calc(1.25rem * var(--a11y-text-scale)); /* 20px mobile */
+}
+
+@media (min-width: 48rem) {
+  .type-h3-card {
+    font-size: calc(1.625rem * var(--a11y-text-scale)); /* 26-28px desktop */
+  }
+}
+
+.type-hero-subtitle {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  line-height: 1.35;
+  font-size: calc(1rem * var(--a11y-text-scale)); /* 16px mobile */
+}
+
+@media (min-width: 48rem) {
+  .type-hero-subtitle {
+    font-size: calc(1.5rem * var(--a11y-text-scale)); /* 24px desktop */
+  }
+}
+
+.type-body-lg {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  line-height: 1.55;
+  font-size: calc(1rem * var(--a11y-text-scale)); /* 16px mobile */
+}
+
+@media (min-width: 48rem) {
+  .type-body-lg {
+    font-size: calc(1.25rem * var(--a11y-text-scale)); /* 20px desktop */
+  }
+}
+
+.type-body {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  line-height: 1.55;
+  font-size: calc(0.9375rem * var(--a11y-text-scale));
+}
+
+@media (min-width: 48rem) {
+  .type-body {
+    font-size: calc(1.0625rem * var(--a11y-text-scale));
+  }
+}
+
+.type-nav {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  line-height: 1.2;
+  font-size: calc(0.9375rem * var(--a11y-text-scale));
+}
+
+.type-stat-title {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  line-height: 1.15;
+  font-size: calc(1.125rem * var(--a11y-text-scale));
+}
+
+@media (min-width: 48rem) {
+  .type-stat-title {
+    font-size: calc(1.5rem * var(--a11y-text-scale));
+  }
+}
+
+.type-brand {
+  font-family: var(--font-brand);
+}
