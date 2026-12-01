@@ -4,14 +4,14 @@ import { Eye, EyeOff, GitFork, Lock, Split } from 'lucide-vue-next'
 import { DEAL_ARENA_LANES } from '@/data/landingContent'
 import { useScrollReveal } from '@/composables/useScrollReveal'
 
-const { targetRef, isRevealed } = useScrollReveal()
+const { setRevealRef, isRevealed } = useScrollReveal()
 const perspective = ref<'buyer' | 'supplier'>('buyer')
 </script>
 
 <template>
   <section
     id="deal-arena"
-    ref="targetRef"
+    :ref="setRevealRef"
     :data-revealed="isRevealed"
     class="reveal-section rounded-section bg-[#032329] px-5 py-12 text-white md:px-12 md:py-16"
     style="

@@ -9,7 +9,7 @@ const emit = defineEmits<{
   openAuth: [mode: 'login' | 'signup']
 }>()
 
-const { targetRef, isRevealed } = useScrollReveal()
+const { setRevealRef, isRevealed } = useScrollReveal()
 const activeIndex = ref(0)
 
 const activeStep = computed(() => WORKFLOW_STEPS[activeIndex.value]!)
@@ -26,7 +26,7 @@ function nextStep() {
 <template>
   <section
     id="how-it-works"
-    ref="targetRef"
+    :ref="setRevealRef"
     :data-revealed="isRevealed"
     class="reveal-section px-2 py-4 md:px-6"
   >

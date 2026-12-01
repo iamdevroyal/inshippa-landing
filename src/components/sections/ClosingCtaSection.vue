@@ -8,13 +8,13 @@ const emit = defineEmits<{
   openContact: []
 }>()
 
-const { targetRef, isRevealed } = useScrollReveal()
+const { setRevealRef, isRevealed } = useScrollReveal()
 </script>
 
 <template>
   <section
     id="get-started"
-    ref="targetRef"
+    :ref="setRevealRef"
     :data-revealed="isRevealed"
     class="reveal-section rounded-section hero-radial-bg px-6 py-14 text-center text-white md:px-12 md:py-20"
   >

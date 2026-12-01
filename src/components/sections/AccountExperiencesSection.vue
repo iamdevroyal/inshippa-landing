@@ -8,13 +8,13 @@ const emit = defineEmits<{
   openAuth: [mode: 'login' | 'signup', accountType?: 'personal' | 'business']
 }>()
 
-const { targetRef, isRevealed } = useScrollReveal()
+const { setRevealRef, isRevealed } = useScrollReveal()
 </script>
 
 <template>
   <section
     id="experiences"
-    ref="targetRef"
+    :ref="setRevealRef"
     :data-revealed="isRevealed"
     class="reveal-section px-2 py-4 md:px-6"
   >

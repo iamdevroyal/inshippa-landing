@@ -1,9 +1,15 @@
-import { onBeforeUnmount, onMounted, ref } from 'vue'
+import { onBeforeUnmount, onMounted, ref, type ComponentPublicInstance } from 'vue'
 
 export function useScrollReveal() {
-  const targetRef = ref<HTMLElement | null>(null)
+  const targetEl = ref<HTMLElement | null>(null)
   const isRevealed = ref(false)
   let observer: IntersectionObserver | null = null
+
+  function setRevealRef(el: Element | ComponentPublicInstance | null) {
+    if (el instanceof HTMLElement) {
+      targetEl.value = el
+    }
+  }
 
   onMounted(() => {
     const prefersReduced =
@@ -16,7 +22,10 @@ export function useScrollReveal() {
       return
     }
 
-    if (!targetRef.value) return
+    if (!targetEl.value) {
+      isRevealed.value = true
+      return
+    }
 
     observer = new IntersectionObserver(
       (entries) => {
@@ -27,15 +36,15 @@ export function useScrollReveal() {
           }
         }
       },
-      { threshold: 0.1, rootMargin: '0px 0px -40px 0px' },
+      { threshold: 0.08, rootMargin: '0px 0px -30px 0px' },
     )
 
-    observer.observe(targetRef.value)
+    observer.observe(targetEl.value)
   })
 
   onBeforeUnmount(() => {
     observer?.disconnect()
   })
 
-  return { targetRef, isRevealed }
+  return { setRevealRef, isRevealed }
 }

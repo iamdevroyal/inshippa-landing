@@ -3,7 +3,7 @@ import { CheckCircle2, FolderKanban, Layers, Lock, Users, Wallet } from 'lucide-
 import { PLATFORM_BENTO_CARDS } from '@/data/landingContent'
 import { useScrollReveal } from '@/composables/useScrollReveal'
 
-const { targetRef, isRevealed } = useScrollReveal()
+const { setRevealRef, isRevealed } = useScrollReveal()
 
 const topCards = PLATFORM_BENTO_CARDS.slice(0, 2)
 const bottomCards = PLATFORM_BENTO_CARDS.slice(2)
@@ -31,7 +31,7 @@ function cardClass(variant: string) {
 <template>
   <section
     id="platform"
-    ref="targetRef"
+    :ref="setRevealRef"
     :data-revealed="isRevealed"
     class="reveal-section space-y-6 md:space-y-8"
   >

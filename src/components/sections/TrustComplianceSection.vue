@@ -4,7 +4,7 @@ import { TRUST_PILLARS } from '@/data/landingContent'
 import { useScrollReveal } from '@/composables/useScrollReveal'
 import ActionButton from '@/components/buttons/ActionButton.vue'
 
-const { targetRef, isRevealed } = useScrollReveal()
+const { setRevealRef, isRevealed } = useScrollReveal()
 
 const iconMap = {
   'badge-check': BadgeCheck,
@@ -21,7 +21,7 @@ function getIcon(name: string) {
 <template>
   <section
     id="trust"
-    ref="targetRef"
+    :ref="setRevealRef"
     :data-revealed="isRevealed"
     class="reveal-section px-2 py-4 md:px-6"
   >

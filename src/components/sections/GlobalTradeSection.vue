@@ -5,7 +5,7 @@ import { TRADE_ROUTE_PRESETS } from '@/data/landingContent'
 import { useScrollReveal } from '@/composables/useScrollReveal'
 import ActionButton from '@/components/buttons/ActionButton.vue'
 
-const { targetRef, isRevealed } = useScrollReveal()
+const { setRevealRef, isRevealed } = useScrollReveal()
 const selectedId = ref(TRADE_ROUTE_PRESETS[0]!.id)
 
 const selectedPreset = computed(
@@ -16,7 +16,7 @@ const selectedPreset = computed(
 <template>
   <section
     id="global-trade"
-    ref="targetRef"
+    :ref="setRevealRef"
     :data-revealed="isRevealed"
     class="reveal-section rounded-section relative overflow-hidden bg-[#032329] px-5 py-12 text-white md:px-12 md:py-16"
     style="
