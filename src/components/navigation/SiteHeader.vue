@@ -114,7 +114,10 @@ watch(
   },
 )
 
+const isMounted = ref(false)
+
 onMounted(() => {
+  isMounted.value = true
   window.addEventListener('scroll', handleScroll, { passive: true })
   window.addEventListener('keydown', onKeydown)
   handleScroll()
@@ -300,7 +303,7 @@ const stickyNavClasses = computed(() =>
   </div>
 
   <!-- Mobile & Tablet Navigation Drawer -->
-  <Teleport to="body">
+  <Teleport v-if="isMounted" to="body">
     <div
       v-if="isMobileMenuOpen"
       class="fixed inset-0 z-50 flex flex-col bg-[#032329] p-5 text-white lg:hidden"

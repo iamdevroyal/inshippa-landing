@@ -1,0 +1,14 @@
+# Permanent canonical redirects (no SPA 200 fallback masking 404s)
+/home / 301
+/index.html / 301
+/knowledge-centre /resources 301
+/faq /resources 301
+/faqs /resources 301
+/security /trust 301
+/company /about 301
+/payments /platform/payments 301
+/deal-arena /platform/deal-arena 301
+/supplier-network /platform/supplier-network 301
+/trade-management /platform/trade-management 301
+/personal /solutions/personal 301
+/business /solutions/business 301

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { ref, watch } from 'vue'
+import { onMounted, ref, watch } from 'vue'
 import { CheckCircle2, X } from 'lucide-vue-next'
 import type { AccountType } from '@/types/landing'
 import ActionButton from '@/components/buttons/ActionButton.vue'
@@ -15,10 +15,15 @@ const emit = defineEmits<{
   close: []
 }>()
 
+const isMounted = ref(false)
 const selectedAccount = ref<AccountType>(props.defaultAccount ?? 'business')
 const submitted = ref(false)
 const emailInput = ref('')
 const companyOrName = ref('')
+
+onMounted(() => {
+  isMounted.value = true
+})
 
 watch(
   () => props.kind,
@@ -34,7 +39,7 @@ function handleSubmit() {
 </script>
 
 <template>
-  <Teleport to="body">
+  <Teleport v-if="isMounted" to="body">
     <div
       v-if="kind"
       class="fixed inset-0 z-50 flex items-center justify-center bg-[#032329]/80 p-4 backdrop-blur-md"

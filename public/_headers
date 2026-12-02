@@ -1,0 +1,32 @@
+# Cloudflare Workers Static Assets response headers
+# Note: Worker-handled routes also enforce these headers directly in worker/index.ts.
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Long-lived immutable caching for fingerprinted Vite JS/CSS/font bundles
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Media & social preview assets
+/videos/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/images/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+/favicon/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+# Crawler discovery files (prompt updates)
+/robots.txt
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/sitemap.xml
+  Cache-Control: public, max-age=3600, must-revalidate
+
+/llms.txt
+  Cache-Control: public, max-age=3600, must-revalidate
