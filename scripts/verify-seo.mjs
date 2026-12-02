@@ -205,7 +205,7 @@ async function run() {
       html,
       /<script\s+[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi,
     )
-    if (jsonLdScripts.length === 0) {
+    if (!route.meta?.seo?.noindex && jsonLdScripts.length === 0) {
       fail(`${relFile} is missing JSON-LD structured data`)
     } else {
       for (const scriptMatch of jsonLdScripts) {

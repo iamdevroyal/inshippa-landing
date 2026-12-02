@@ -5,7 +5,7 @@ Official public marketing website for **Inshippa** (*Your Gateway to Global Trad
 ## Stack
 
 - **Vue 3** (`<script setup lang="ts">`) with build-time SSG prerendering & `createSSRApp` hydration
-- **Vue Router** (`vue-router` — 19 dedicated marketing, product, onboarding, resource, and legal routes + `404.html`)
+- **Vue Router** (`vue-router` — dedicated marketing, product, onboarding, auth, resource, and legal routes + `404.html`)
 - **Cloudflare Workers with Static Assets** (`wrangler.jsonc`, `worker/index.ts`, `_headers`, `_redirects`)
 - **TypeScript**
 - **Vite**
@@ -26,7 +26,7 @@ npm run build:verify
 npm run preview
 ```
 
-This builds the client bundle and SSR entry, prerenders all 19 public routes plus `dist/404.html`, generates `dist/sitemap.xml`, `dist/robots.txt`, and `dist/llms.txt`, and runs automated non-JS HTML & metadata checks via `scripts/verify-seo.mjs`. See [docs/INSHIPPA_FRONTEND_SEO_STANDARD.md](./docs/INSHIPPA_FRONTEND_SEO_STANDARD.md) for the reusable Inshippa Vue + Cloudflare SEO standard.
+This builds the client bundle and SSR entry, prerenders all public routes plus `dist/404.html`, generates `dist/sitemap.xml`, `dist/robots.txt`, and `dist/llms.txt`, and runs automated non-JS HTML & metadata checks via `scripts/verify-seo.mjs`. See [docs/INSHIPPA_FRONTEND_SEO_STANDARD.md](./docs/INSHIPPA_FRONTEND_SEO_STANDARD.md) for the reusable Inshippa Vue + Cloudflare SEO standard.
 
 ## Architecture
 

@@ -11,15 +11,11 @@ export function useAuthModal() {
 
   function openAuth(mode: 'login' | 'signup', accountType?: AccountType) {
     if (accountType) defaultAccount.value = accountType
-    if (mode === 'signup') {
-      modalKind.value = null
-      void router.push({
-        path: '/register',
-        query: accountType ? { account: accountType } : undefined,
-      })
-      return
-    }
-    modalKind.value = mode
+    modalKind.value = null
+    void router.push({
+      path: mode === 'login' ? '/login' : '/register',
+      query: accountType ? { account: accountType } : undefined,
+    })
   }
 
   function openLegal() {

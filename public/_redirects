@@ -3,6 +3,8 @@
 /index.html / 301
 /signup /register 301
 /onboarding /register 301
+/signin /login 301
+/reset-password /forgot-password 301
 /knowledge-centre /resources 301
 /faq /resources 301
 /faqs /resources 301

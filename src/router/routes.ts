@@ -19,6 +19,8 @@ import DevelopersPage from '@/pages/DevelopersPage.vue'
 import PrivacyPage from '@/pages/PrivacyPage.vue'
 import TermsPage from '@/pages/TermsPage.vue'
 import RegisterPage from '@/pages/RegisterPage.vue'
+import LoginPage from '@/pages/LoginPage.vue'
+import ForgotPasswordPage from '@/pages/ForgotPasswordPage.vue'
 import NotFoundPage from '@/pages/NotFoundPage.vue'
 
 declare module 'vue-router' {
@@ -390,6 +392,37 @@ export const publicRoutes: RouteRecordRaw[] = [
         ],
         priority: '0.9',
         changefreq: 'monthly',
+      },
+    },
+  },
+  {
+    path: '/login',
+    name: 'login',
+    component: LoginPage,
+    meta: {
+      seo: {
+        title: 'Log In — Inshippa Account & Business Workspace',
+        description:
+          'Sign in to your Inshippa identity to access your Personal purchase history, Supplier Network and authorised Business workspaces.',
+        breadcrumbs: [
+          { name: 'Home', path: '/' },
+          { name: 'Log In', path: '/login' },
+        ],
+        priority: '0.7',
+        changefreq: 'monthly',
+      },
+    },
+  },
+  {
+    path: '/forgot-password',
+    name: 'forgot-password',
+    component: ForgotPasswordPage,
+    meta: {
+      seo: {
+        title: 'Reset Password — Inshippa',
+        description: 'Reset your Inshippa account password using email verification.',
+        noindex: true,
+        omitFromSitemap: true,
       },
     },
   },
