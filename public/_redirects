@@ -1,6 +1,8 @@
 # Permanent canonical redirects (no SPA 200 fallback masking 404s)
 /home / 301
 /index.html / 301
+/signup /register 301
+/onboarding /register 301
 /knowledge-centre /resources 301
 /faq /resources 301
 /faqs /resources 301

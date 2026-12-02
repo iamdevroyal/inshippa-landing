@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { onMounted, ref, watch } from 'vue'
+import { RouterLink } from 'vue-router'
 import { CheckCircle2, X } from 'lucide-vue-next'
 import type { AccountType } from '@/types/landing'
 import ActionButton from '@/components/buttons/ActionButton.vue'
@@ -185,6 +186,17 @@ function handleSubmit() {
                 }}
               </ActionButton>
             </div>
+
+            <p v-if="kind === 'login'" class="text-center text-xs text-[#b1debe]">
+              New to Inshippa?
+              <RouterLink
+                :to="{ path: '/register', query: { account: selectedAccount } }"
+                class="font-semibold text-[#81f271] underline underline-offset-4 hover:text-white"
+                @click="emit('close')"
+              >
+                Create your account
+              </RouterLink>
+            </p>
           </form>
         </template>
       </div>

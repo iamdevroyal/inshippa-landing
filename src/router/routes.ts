@@ -18,6 +18,7 @@ import ContactPage from '@/pages/ContactPage.vue'
 import DevelopersPage from '@/pages/DevelopersPage.vue'
 import PrivacyPage from '@/pages/PrivacyPage.vue'
 import TermsPage from '@/pages/TermsPage.vue'
+import RegisterPage from '@/pages/RegisterPage.vue'
 import NotFoundPage from '@/pages/NotFoundPage.vue'
 
 declare module 'vue-router' {
@@ -371,6 +372,24 @@ export const publicRoutes: RouteRecordRaw[] = [
         ],
         priority: '0.4',
         changefreq: 'yearly',
+      },
+    },
+  },
+  {
+    path: '/register',
+    name: 'register',
+    component: RegisterPage,
+    meta: {
+      seo: {
+        title: 'Create Account — Personal & Business Onboarding | Inshippa',
+        description:
+          'Start with Inshippa Personal for straightforward international purchases or configure an Inshippa Business workspace for Supplier Network, Deal Arena and KYB onboarding.',
+        breadcrumbs: [
+          { name: 'Home', path: '/' },
+          { name: 'Create Account', path: '/register' },
+        ],
+        priority: '0.9',
+        changefreq: 'monthly',
       },
     },
   },
