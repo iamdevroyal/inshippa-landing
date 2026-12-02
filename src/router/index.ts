@@ -185,7 +185,8 @@ const routes: RouteRecordRaw[] = [
     component: PrivacyPage,
     meta: {
       title: 'Privacy Policy — Inshippa',
-      description: 'Reserved route awaiting publication of Inshippa’s approved Privacy Policy.',
+      description:
+        'How Inshippa collects, uses, stores, shares and protects personal information across Personal and Business accounts.',
     },
   },
   {
@@ -194,7 +195,8 @@ const routes: RouteRecordRaw[] = [
     component: TermsPage,
     meta: {
       title: 'Terms of Service — Inshippa',
-      description: 'Reserved route awaiting publication of Inshippa’s approved Terms of Service.',
+      description:
+        'Terms governing access to and use of the Inshippa platform, Supplier Network, Deal Arena and Inshippa Pay workflows.',
     },
   },
   {

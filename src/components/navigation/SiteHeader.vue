@@ -252,7 +252,7 @@ const stickyNavClasses = computed(() =>
           src="/assets/inshippa-logo-horizontal.svg"
           alt="Inshippa"
           decoding="sync"
-          class="h-9 w-auto md:h-10"
+          class="h-8 w-auto sm:h-9 md:h-10"
         />
       </RouterLink>
 
@@ -288,7 +288,7 @@ const stickyNavClasses = computed(() =>
         </ActionButton>
         <button
           type="button"
-          class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-[#032329]/80 text-white lg:hidden"
+          class="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/15 bg-[#032329]/80 text-white lg:hidden"
           aria-label="Open menu"
           @click="isMobileMenuOpen = !isMobileMenuOpen"
         >

@@ -71,15 +71,15 @@ const selectedPreset = computed(
           </div>
         </div>
 
-        <div class="mt-6 flex flex-wrap items-center gap-x-3 gap-y-4 text-lg font-medium md:text-2xl">
+        <div class="mt-6 flex flex-wrap items-center gap-x-2.5 gap-y-3 text-base font-medium md:gap-x-3 md:gap-y-4 md:text-2xl">
           <span class="text-white">Coordinate purchase to</span>
-          <span class="corridor-pill text-base md:text-lg">
+          <span class="corridor-pill text-sm md:text-lg">
             <Globe2 class="h-4 w-4 text-[#0a3f48]" />
             <span>{{ selectedPreset.destinationMarket }}</span>
             <ChevronDown class="h-4 w-4 opacity-60" />
           </span>
           <span class="text-white">across</span>
-          <span class="corridor-pill text-base md:text-lg">
+          <span class="corridor-pill text-sm md:text-lg">
             <span>{{ selectedPreset.originCurrency }} → {{ selectedPreset.settlementCurrency }}</span>
           </span>
         </div>
@@ -87,9 +87,9 @@ const selectedPreset = computed(
         <hr class="my-6 border-white/15" />
 
         <div class="flex flex-wrap items-center justify-between gap-4">
-          <div class="flex flex-wrap items-center gap-3 text-lg font-medium md:text-2xl">
+          <div class="flex flex-wrap items-center gap-2.5 text-base font-medium md:gap-3 md:text-2xl">
             <span class="text-white">linked with</span>
-            <span class="corridor-pill text-base md:text-lg">
+            <span class="corridor-pill text-sm md:text-lg">
               <FileText class="h-4 w-4 text-[#0a3f48]" />
               <span>{{ selectedPreset.documentFocus }}</span>
             </span>

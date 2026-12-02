@@ -23,7 +23,9 @@ const emit = defineEmits<{
 
 const classes = computed(() => [
   props.variant === 'primary' ? 'btn-lime-pill' : 'btn-ghost-pill',
-  props.size === 'lg' ? 'text-base md:text-lg px-6 py-3 md:px-7 md:py-3.5' : 'text-sm md:text-base',
+  props.size === 'lg'
+    ? 'text-sm px-5 py-2.5 md:text-base md:px-7 md:py-3.5'
+    : 'text-sm md:text-[15px]',
 ])
 </script>
 

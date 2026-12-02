@@ -43,7 +43,7 @@ const perspective = ref<'buyer' | 'supplier'>('buyer')
 
         <!-- Buyer vs Supplier Private Lane Perspective Toggle -->
         <div
-          class="inline-flex shrink-0 self-start rounded-full border border-white/15 bg-[#07353d] p-1"
+          class="inline-flex max-w-full flex-wrap shrink-0 self-start rounded-full border border-white/15 bg-[#07353d] p-1"
           role="tablist"
           aria-label="Deal Arena view perspective"
         >
@@ -51,7 +51,7 @@ const perspective = ref<'buyer' | 'supplier'>('buyer')
             type="button"
             role="tab"
             :aria-selected="perspective === 'buyer'"
-            class="rounded-full px-4 py-2 text-xs font-semibold transition md:text-sm"
+            class="rounded-full px-3 py-1.5 text-xs font-semibold transition md:px-4 md:py-2 md:text-sm"
             :class="
               perspective === 'buyer'
                 ? 'bg-[#81f271] text-[#032329]'
@@ -59,14 +59,14 @@ const perspective = ref<'buyer' | 'supplier'>('buyer')
             "
             @click="perspective = 'buyer'"
           >
-            <Eye class="mr-1.5 inline h-3.5 w-3.5" />
+            <Eye class="mr-1 inline h-3.5 w-3.5" />
             Buyer Comparison View
           </button>
           <button
             type="button"
             role="tab"
             :aria-selected="perspective === 'supplier'"
-            class="rounded-full px-4 py-2 text-xs font-semibold transition md:text-sm"
+            class="rounded-full px-3 py-1.5 text-xs font-semibold transition md:px-4 md:py-2 md:text-sm"
             :class="
               perspective === 'supplier'
                 ? 'bg-[#81f271] text-[#032329]'
@@ -74,7 +74,7 @@ const perspective = ref<'buyer' | 'supplier'>('buyer')
             "
             @click="perspective = 'supplier'"
           >
-            <Lock class="mr-1.5 inline h-3.5 w-3.5" />
+            <Lock class="mr-1 inline h-3.5 w-3.5" />
             Supplier A Private View
           </button>
         </div>

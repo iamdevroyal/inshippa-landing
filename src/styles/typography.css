@@ -1,14 +1,30 @@
 /* Typography Roles & Responsive Scale
-   Grounded in neema-typography.json (@media min-width: 48rem / 768px)
+   Uses --font-monigue ("monigue", "monigue Fallback") for hero display headlines
+   with @fontsource/anton fallback until a licensed commercial Monigue file is installed.
 */
 
+@font-face {
+  font-family: 'monigue Fallback';
+  src: local('Arial');
+  ascent-override: 102.39%;
+  descent-override: 34.13%;
+  line-gap-override: 0%;
+  size-adjust: 73.25%;
+}
+
 .type-display {
-  font-family: var(--font-display);
+  font-family: var(--font-monigue);
   font-weight: 400;
   text-transform: uppercase;
   line-height: 0.92;
   letter-spacing: 0.01em;
-  font-size: calc(3rem * var(--a11y-text-scale)); /* 48px mobile */
+  font-size: calc(2.625rem * var(--a11y-text-scale)); /* 42px small mobile */
+}
+
+@media (min-width: 26rem) {
+  .type-display {
+    font-size: calc(3rem * var(--a11y-text-scale)); /* 48px mobile */
+  }
 }
 
 @media (min-width: 48rem) {
@@ -24,12 +40,18 @@
 }
 
 .type-display-closing {
-  font-family: var(--font-display);
+  font-family: var(--font-monigue);
   font-weight: 400;
   text-transform: uppercase;
   line-height: 0.94;
   letter-spacing: 0.01em;
-  font-size: calc(2.625rem * var(--a11y-text-scale));
+  font-size: calc(2.125rem * var(--a11y-text-scale)); /* 34px mobile */
+}
+
+@media (min-width: 30rem) {
+  .type-display-closing {
+    font-size: calc(2.625rem * var(--a11y-text-scale));
+  }
 }
 
 @media (min-width: 48rem) {
@@ -41,9 +63,9 @@
 .type-h2 {
   font-family: var(--font-sans);
   font-weight: 600;
-  line-height: 1.1;
+  line-height: 1.12;
   letter-spacing: -0.02em;
-  font-size: calc(1.75rem * var(--a11y-text-scale)); /* 28px mobile */
+  font-size: calc(1.5rem * var(--a11y-text-scale)); /* 24px mobile */
 }
 
 @media (min-width: 48rem) {
@@ -71,25 +93,25 @@
   font-weight: 600;
   line-height: 1.25;
   letter-spacing: -0.01em;
-  font-size: calc(1.25rem * var(--a11y-text-scale)); /* 20px mobile */
+  font-size: calc(1.125rem * var(--a11y-text-scale)); /* 18px mobile */
 }
 
 @media (min-width: 48rem) {
   .type-h3-card {
-    font-size: calc(1.625rem * var(--a11y-text-scale)); /* 26-28px desktop */
+    font-size: calc(1.625rem * var(--a11y-text-scale)); /* 26px desktop */
   }
 }
 
 .type-hero-subtitle {
   font-family: var(--font-sans);
   font-weight: 400;
-  line-height: 1.35;
-  font-size: calc(1rem * var(--a11y-text-scale)); /* 16px mobile */
+  line-height: 1.38;
+  font-size: calc(0.9375rem * var(--a11y-text-scale)); /* 15px mobile */
 }
 
 @media (min-width: 48rem) {
   .type-hero-subtitle {
-    font-size: calc(1.5rem * var(--a11y-text-scale)); /* 24px desktop */
+    font-size: calc(1.375rem * var(--a11y-text-scale)); /* 22px desktop */
   }
 }
 
@@ -97,7 +119,7 @@
   font-family: var(--font-sans);
   font-weight: 400;
   line-height: 1.55;
-  font-size: calc(1rem * var(--a11y-text-scale)); /* 16px mobile */
+  font-size: calc(0.9375rem * var(--a11y-text-scale)); /* 15px mobile */
 }
 
 @media (min-width: 48rem) {
@@ -110,7 +132,7 @@
   font-family: var(--font-sans);
   font-weight: 400;
   line-height: 1.55;
-  font-size: calc(0.9375rem * var(--a11y-text-scale));
+  font-size: calc(0.875rem * var(--a11y-text-scale)); /* 14px mobile */
 }
 
 @media (min-width: 48rem) {
@@ -130,12 +152,12 @@
   font-family: var(--font-sans);
   font-weight: 600;
   line-height: 1.15;
-  font-size: calc(1.125rem * var(--a11y-text-scale));
+  font-size: calc(1rem * var(--a11y-text-scale));
 }
 
 @media (min-width: 48rem) {
   .type-stat-title {
-    font-size: calc(1.5rem * var(--a11y-text-scale));
+    font-size: calc(1.375rem * var(--a11y-text-scale));
   }
 }
 
