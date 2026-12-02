@@ -72,9 +72,9 @@
   <circle cx="256" cy="252" r="155" fill="none" stroke="url(#inshippa-dark-rim)" stroke-width="2.5"/>
   <path d="M46 250 C52 310 106 336 186 318 C274 298 358 238 426 162 L408 144 L488 116 L454 194 L438 178 C368 268 272 344 176 362 C82 380 34 330 46 250 Z" fill="url(#inshippa-dark-main-swoosh)"/>
 
-  <!-- Comfortaa Bold wordmark (white) + signature lime dot on the second "i" -->
+  <!-- Comfortaa ExtraBold-weighted wordmark (white) + signature lime dot on the second "i" -->
   <g transform="translate(510 346)">
-    <g fill="#F7FCFA">
+    <g fill="#F7FCFA" stroke="#F7FCFA" stroke-width="30" stroke-linejoin="round" stroke-linecap="round">
       <!-- I -->
       <path d="M100 52V729Q100 752 115.0 766.5Q130 781 152 781Q175 781 189.5 766.5Q204 752 204 729V52Q204 30 189.5 15.0Q175 0 152 0Q130 0 115.0 15.0Q100 30 100 52Z" transform="translate(0.000,0) scale(0.205000,-0.205000)"/>
       <!-- n -->
@@ -93,6 +93,6 @@
       <path d="M613 273V50Q613 28 598.5 13.5Q584 -1 562 -1Q540 -1 525.5 13.5Q511 28 511 50V87Q476 44 426.0 20.0Q376 -4 318 -4Q246 -4 187.5 32.0Q129 68 95.5 131.5Q62 195 62 273Q62 351 98.0 414.5Q134 478 197.5 514.5Q261 551 338 551Q415 551 477.5 514.5Q540 478 576.5 414.5Q613 351 613 273ZM515 273Q515 326 492.0 369.0Q469 412 428.5 436.5Q388 461 338 461Q288 461 247.5 436.5Q207 412 183.5 369.0Q160 326 160 273Q160 220 183.5 177.5Q207 135 247.5 110.5Q288 86 338 86Q388 86 428.5 110.5Q469 135 492.0 177.5Q515 220 515 273Z" transform="translate(803.600,0) scale(0.205000,-0.205000)"/>
     </g>
     <!-- Lime green dot on second "i" -->
-    <path d="M85 702Q85 729 104.5 748.5Q124 768 151 768Q178 768 197.5 748.5Q217 729 217 702Q217 675 197.5 655.5Q178 636 151 636Q124 636 104.5 655.5Q85 675 85 702Z" fill="url(#inshippa-dark-idot)" transform="translate(453.460,0) scale(0.205000,-0.205000)"/>
+    <path d="M85 702Q85 729 104.5 748.5Q124 768 151 768Q178 768 197.5 748.5Q217 729 217 702Q217 675 197.5 655.5Q178 636 151 636Q124 636 104.5 655.5Q85 675 85 702Z" fill="url(#inshippa-dark-idot)" stroke="url(#inshippa-dark-idot)" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" transform="translate(453.460,0) scale(0.205000,-0.205000)"/>
   </g>
 </svg>
