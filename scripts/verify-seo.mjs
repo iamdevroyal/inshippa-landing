@@ -287,9 +287,11 @@ async function run() {
     }
   }
 
-  // 6. Validate Cloudflare Worker preview noindex protection & wrangler config
+  // 6. Validate Cloudflare preview noindex protection across Workers & Pages configs
   const wranglerPath = path.join(rootDir, 'wrangler.jsonc')
+  const edgeHandlerPath = path.join(rootDir, 'edge', 'seoEdgeHandler.ts')
   const workerPath = path.join(rootDir, 'worker', 'index.ts')
+  const pagesMiddlewarePath = path.join(rootDir, 'functions', '_middleware.ts')
   if (!fs.existsSync(wranglerPath)) {
     fail('Missing wrangler.jsonc for Cloudflare Workers Static Assets deployment')
   } else {
@@ -302,16 +304,23 @@ async function run() {
     }
   }
 
-  if (!fs.existsSync(workerPath)) {
-    fail('Missing worker/index.ts for Cloudflare edge canonical redirects & preview noindex headers')
+  if (!fs.existsSync(edgeHandlerPath)) {
+    fail('Missing edge/seoEdgeHandler.ts for shared Cloudflare canonical redirects & preview noindex headers')
   } else {
-    const workerText = fs.readFileSync(workerPath, 'utf-8')
-    if (!workerText.includes('X-Robots-Tag') || !workerText.includes('noindex, nofollow')) {
-      fail('worker/index.ts must apply X-Robots-Tag: noindex, nofollow on non-production preview hosts')
+    const edgeText = fs.readFileSync(edgeHandlerPath, 'utf-8')
+    if (!edgeText.includes('X-Robots-Tag') || !edgeText.includes('noindex, nofollow')) {
+      fail('edge/seoEdgeHandler.ts must apply X-Robots-Tag: noindex, nofollow on non-production preview hosts')
     }
-    if (!workerText.includes('/robots.txt')) {
-      fail('worker/index.ts must serve Disallow: / robots.txt on non-production preview hosts')
+    if (!edgeText.includes('/robots.txt')) {
+      fail('edge/seoEdgeHandler.ts must serve Disallow: / robots.txt on non-production preview hosts')
     }
+  }
+
+  if (!fs.existsSync(workerPath)) {
+    fail('Missing worker/index.ts entry point')
+  }
+  if (!fs.existsSync(pagesMiddlewarePath)) {
+    fail('Missing functions/_middleware.ts for Cloudflare Pages preview noindex & canonical redirects')
   }
 
   reportAndExit(publicRoutes.length)

@@ -1,5 +1,12 @@
-# Cloudflare Workers Static Assets response headers
-# Note: Worker-handled routes also enforce these headers directly in worker/index.ts.
+# Cloudflare Pages & Workers Static Assets response headers
+# Note: edge/seoEdgeHandler.ts (used by both worker/index.ts and functions/_middleware.ts) also enforces these headers dynamically.
+
+# Prevent indexing on Cloudflare Pages (*.pages.dev) staging subdomains
+https://inshippa.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
+
+https://*.inshippa.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
 
 /*
   X-Content-Type-Options: nosniff
