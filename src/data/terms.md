@@ -1,11 +1,11 @@
 # INSHIPPA TERMS OF SERVICE
 
-**Effective Date:** [Insert publication date]  
-**Last Updated:** [Insert publication date]
+**Effective Date:** November, 2026  
+**Last Updated:** December, 2026 
 
 Welcome to Inshippa.
 
-Inshippa is a global trade payments and coordination platform designed to help individuals and businesses discover suppliers, organise purchases, manage supplier relationships, coordinate cross-border payments and maintain records of their trade activities.
+Inshippa is a global trade payments and coordination platform designed to help individuals and businesses discover suppliers, organise purchases, manage supplier relationships, coordinate cross-border payments and logistics and maintain records of their trade activities.
 
 These Terms of Service ("Terms") govern your access to and use of the Inshippa website, platform, applications, products and associated services.
 
@@ -15,13 +15,13 @@ If you do not agree with these Terms, you must not create an account or use the 
 
 Please read these Terms carefully.
 
----
+
 
 ## 1. DEFINITIONS AND INTERPRETATION
 
 For the purposes of these Terms:
 
-**"Inshippa", "we", "us" or "our"** means the legal entity responsible for operating the Inshippa platform and providing the relevant services.
+**"Inshippa", "Inshippa Technologies", "we", "us" or "our"** means the legal entity responsible for operating the Inshippa platform and providing the relevant services.
 
 **"Platform"** means the Inshippa website, applications, software, interfaces, features and related digital services.
 
@@ -645,7 +645,7 @@ You represent that:
 
 ### 13.4 Inshippa intellectual property
 
-The Platform and its underlying technology, design, software, branding, trademarks, graphics, interfaces, documentation and other materials are owned by or licensed to Inshippa.
+The Platform and its underlying technology, design, software, branding, trademarks, graphics, interfaces, documentation and other materials are owned by or licensed to Inshippa Technologies.
 
 Except as expressly permitted by law or authorised in writing, you must not:
 
@@ -986,11 +986,9 @@ If you do not agree with the revised Terms, you should stop using the affected s
 
 ## 27. GOVERNING LAW AND JURISDICTION
 
-These Terms are governed by the laws of [Insert the approved governing jurisdiction], subject to any mandatory consumer protection, data protection or other legal requirements that apply in your country of residence or to the relevant service.
+These Terms are governed by the laws of Federal Republic of Nigeria, subject to any mandatory consumer protection, data protection or other legal requirements that apply in your country of residence or to the relevant service.
 
-The courts of [Insert the approved jurisdiction] will have jurisdiction over disputes arising from these Terms, subject to mandatory legal rights and any valid dispute resolution agreement.
-
-The governing law and jurisdiction must be confirmed by Inshippa's legal advisers before publication.
+The courts of Lagos State, Nigeria will have jurisdiction over disputes arising from these Terms, subject to mandatory legal rights and any valid dispute resolution agreement.
 
 ## 28. GENERAL PROVISIONS
 
@@ -1039,18 +1037,17 @@ If you have questions about these Terms, need assistance or wish to submit a for
 **Inshippa**
 
 Website: https://inshippa.com  
-General enquiries: [Insert official contact email]  
-Legal enquiries: [Insert legal contact email]  
-Registered legal entity: [Insert registered company name]  
-Registered address: [Insert registered business address]
+General enquiries: hello@inshippa.com 
+Legal enquiries: legal@inshippa.com 
+Registered legal entity: InShippa Technologies 
+Registered address: Lagos, Nigeria
 
 For privacy-related enquiries, please refer to our Privacy Policy.
 
----
 
 ## 30. FINAL NOTICE
 
-Inshippa is built to make international trade more organised, transparent and accessible by bringing supplier relationships, sourcing activities, payment coordination and trade records into one connected platform.
+Inshippa is built to make international trade more organised, transparent and accessible by bringing supplier relationships, sourcing activities, payment coordination, logistics and trade records into one connected platform.
 
 By using Inshippa, you agree to use these services responsibly, provide accurate information, respect other Users and comply with applicable laws.
 

@@ -1,7 +1,7 @@
 # INSHIPPA PRIVACY POLICY
 
-**Effective Date:** [Insert publication date]  
-**Last Updated:** [Insert publication date]
+**Effective Date:** November, 2026  
+**Last Updated:** December, 2026
 
 At Inshippa, we recognise that trust is essential to international trade. Protecting the personal information of individuals and businesses using our platform is an important part of how we build and operate our services.
 
@@ -42,11 +42,11 @@ This policy should be read alongside our Terms of Service and any additional pri
 
 The relevant Inshippa operating entity acts as the data controller, or equivalent responsible organisation under applicable law, for personal information processed in connection with the services and purposes described in this policy.
 
-**Company name:** [Insert registered legal entity name]  
-**Registered address:** [Insert registered business address]  
+**Company name:** InShippa Technologies 
+**Registered address:** Lagos, Nigeria 
 **Website:** https://inshippa.com  
-**Privacy enquiries:** [Insert privacy email address]  
-**General enquiries:** [Insert official contact email]
+**Privacy enquiries:** privacy@inshippa.com 
+**General enquiries:** hello@inshippa.com
 
 Where Inshippa processes personal information on behalf of a business customer under that customer's instructions, Inshippa may act as a data processor or service provider rather than as the controller of that information.
 
@@ -812,7 +812,7 @@ We encourage you to contact us first so that we can investigate and attempt to r
 
 To exercise a privacy right or submit a privacy-related request, contact us using:
 
-**Privacy email:** [Insert official privacy email address]
+**Privacy email:** privacy@inshippa.com
 
 Please include:
 
@@ -1017,9 +1017,9 @@ If you have questions, concerns or requests relating to this Privacy Policy or t
 
 **Inshippa Privacy Team**
 
-Email: [Insert official privacy email address]  
+Email: privacy@inshippa.com 
 Website: https://inshippa.com  
-Address: [Insert registered business address]
+Address: Lagos, Nigeria
 
 Please use the subject line "Privacy Request" when submitting a privacy-related enquiry.
 

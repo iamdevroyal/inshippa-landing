@@ -51,7 +51,7 @@ const selectedPreset = computed(
       >
         <div class="flex flex-wrap items-center gap-3">
           <span class="text-xs font-semibold uppercase tracking-wider text-[#b1debe]">
-            Illustrative Workflow Preview
+            Workflow Preview
           </span>
           <div class="flex flex-wrap gap-2">
             <button

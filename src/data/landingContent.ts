@@ -74,13 +74,13 @@ export const HERO_CAPABILITY_CARDS: CapabilityHighlight[] = [
   {
     id: 'cross-border-payments',
     title: 'Cross-Border Payments',
-    description: 'Coordinate eligible international payment workflows.',
+    description: 'Pay suppliers directly with your local currency',
     icon: 'arrow-left-right',
   },
   {
     id: 'trade-visibility',
-    title: 'Trade Visibility',
-    description: 'Keep purchase records, documents and transaction progress connected.',
+    title: 'Trade Management',
+    description: 'Keep purchase records, shipping logistics and transaction progress connected.',
     icon: 'file-check',
   },
 ]
@@ -108,7 +108,7 @@ export const PLATFORM_BENTO_CARDS: BentoCard[] = [
     id: 'bento-inshippa-pay',
     title: 'Inshippa Pay',
     description:
-      'Coordinate eligible cross-border payment workflows through supported payment routes with clear status tracking linked to your supplier order.',
+      'Pay your suppliers directly with your currency with clear status tracking linked to your supplier order.',
     icon: 'wallet',
     variant: 'lime',
   },
@@ -134,7 +134,7 @@ export const WORKFLOW_STEPS: WorkflowStep[] = [
   {
     number: '01',
     title: 'Connect with suppliers',
-    summary: 'Discover public suppliers or invite your existing trading partners.',
+    summary: '',
     detail:
       'Start with the suppliers you already trust via private invitation, or browse opt-in public supplier profiles while keeping verification and payment eligibility clearly separated.',
     artifactLabel: 'Supplier Directory & Private Invite',
@@ -143,7 +143,7 @@ export const WORKFLOW_STEPS: WorkflowStep[] = [
   {
     number: '02',
     title: 'Organise your purchase',
-    summary: 'Create a structured purchase requirement or sourcing project.',
+    summary: '',
     detail:
       'Capture product specifications, quantities, target delivery windows and required trade documents inside a single parent sourcing project.',
     artifactLabel: 'Parent Sourcing Project #SP-104',
@@ -152,27 +152,27 @@ export const WORKFLOW_STEPS: WorkflowStep[] = [
   {
     number: '03',
     title: 'Compare and agree',
-    summary: 'Receive private quotations, negotiate and select suppliers.',
+    summary: '',
     detail:
-      'Each invited supplier responds inside its own private lane. Compare commercial terms side by side and award one supplier or split across several.',
+      'Receive private quotations from each invited supplier inside its own private lane. Compare, negotiate commercial terms side by side and award one supplier or split across several.',
     artifactLabel: 'Consolidated Buyer Comparison',
     statusBadge: 'Split or Full Award',
   },
   {
     number: '04',
     title: 'Coordinate payment',
-    summary: 'Obtain an eligible payment quote and initiate a supported route.',
+    summary: '',
     detail:
-      'Where a route is supported and compliance checks are satisfied, review quote details and link the payment workflow directly to the awarded supplier order.',
+      'Obtain an eligible payment quote and initiate payment, review quote details and link the payment workflow directly to the awarded supplier order.',
     artifactLabel: 'Route Quote & Beneficiary Check',
     statusBadge: 'Eligible Route Workflow',
   },
   {
     number: '05',
     title: 'Follow the transaction',
-    summary: 'Track payment progress, documents and fulfilment updates.',
+    summary: '',
     detail:
-      'Keep invoices, purchase records, payment status updates and fulfilment milestones connected to each supplier-specific order.',
+      'Track payment progress, keep invoices, purchase records, payment status updates and fulfilment milestones connected to each supplier-specific order.',
     artifactLabel: 'Linked Order & Fulfilment Log',
     statusBadge: 'End-to-End Record',
   },
@@ -182,7 +182,7 @@ export const DEAL_ARENA_LANES: DealArenaLane[] = [
   {
     id: 'lane-a',
     supplierLabel: 'Supplier Lane A',
-    region: 'Guangzhou, China (Illustrative)',
+    region: 'Guangzhou, China',
     unitPrice: 'USD 14.20 / unit',
     leadTime: '18 days production',
     moq: '500 units',
@@ -193,7 +193,7 @@ export const DEAL_ARENA_LANES: DealArenaLane[] = [
   {
     id: 'lane-b',
     supplierLabel: 'Supplier Lane B',
-    region: 'Shenzhen, China (Illustrative)',
+    region: 'Shenzhen, China',
     unitPrice: 'USD 14.85 / unit',
     leadTime: '12 days production',
     moq: '300 units',
@@ -204,7 +204,7 @@ export const DEAL_ARENA_LANES: DealArenaLane[] = [
   {
     id: 'lane-c',
     supplierLabel: 'Supplier Lane C',
-    region: 'Istanbul, Turkey (Illustrative)',
+    region: 'Istanbul, Turkey',
     unitPrice: 'USD 15.60 / unit',
     leadTime: '15 days production',
     moq: '400 units',
@@ -217,12 +217,12 @@ export const DEAL_ARENA_LANES: DealArenaLane[] = [
 export const TRADE_ROUTE_PRESETS: TradeRoutePreset[] = [
   {
     id: 'ng-cn',
-    corridorLabel: 'Nigeria → China (Illustrative)',
+    corridorLabel: 'Nigeria → China',
     originCurrency: 'NGN',
     destinationMarket: 'China',
     settlementCurrency: 'CNY / USD',
     documentFocus: 'Proforma Invoice & PO',
-    note: 'Illustrative validation corridor: Nigeria–China is an initial focus example, not an enabled live commercial payout guarantee.',
+    note: 'Validation corridor: Nigeria–China is an initial focus example, not an enabled live commercial payout guarantee.',
   },
   {
     id: 'ng-gb',

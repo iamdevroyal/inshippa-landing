@@ -89,7 +89,7 @@ const perspective = ref<'buyer' | 'supplier'>('buyer')
             Parent Sourcing Project · Consolidated Progress
           </p>
           <p class="mt-1 text-base font-semibold text-white md:text-lg">
-            Commercial Packaging & Components — Project #SP-104 (Illustrative)
+            Commercial Packaging & Components — Project #SP-104
           </p>
           <p class="mt-1 text-xs text-[#b1debe]">
             1 buyer requirement · 3 isolated supplier lanes · Split award across 2 suppliers

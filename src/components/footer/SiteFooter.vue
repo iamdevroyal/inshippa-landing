@@ -17,7 +17,7 @@ import { GLOBAL_FOOTER_COLUMNS } from '@/data/navigation'
             />
           </RouterLink>
           <p class="mt-4 max-w-[340px] text-sm leading-relaxed text-[#b1debe]">
-            Inshippa connects suppliers, international purchases and cross-border trade workflows in
+            Connecting buyers and suppliers, international purchases and cross-border trade workflows in
             one platform.
           </p>
           <p class="mt-3 text-xs font-semibold uppercase tracking-wider text-[#81f271]">
@@ -45,7 +45,7 @@ import { GLOBAL_FOOTER_COLUMNS } from '@/data/navigation'
       </div>
 
       <div
-        class="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs leading-relaxed text-[#b1debe]/85 md:flex-row md:items-center"
+        class="mt-12 mb-6 flex flex-col items-start justify-between gap-4 border-t border-white/10 pt-6 text-xs leading-relaxed text-[#b1debe]/85 md:flex-row md:items-center"
       >
         <p>
           © 2026 Inshippa. Global trade payments and coordination platform. Payment route

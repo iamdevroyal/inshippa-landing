@@ -170,7 +170,13 @@ function handleSubmit() {
             </span>
             <h2 class="type-h3-dark mt-3 text-white">WE LOOK FORWARD TO CONNECTING.</h2>
             <p class="type-body mt-3 text-[#b1debe]">
-              Verified company email addresses and official social channels will be published here
+              Email Address: hello@inshippa.com
+            </p>
+            <p class="type-body mt-3 text-[#b1debe]">
+              Phone: +2347035148792
+            </p>
+            <p class="type-body mt-3 text-[#b1debe]">
+              Verified company official social channels will be published here
               once finalised for public release.
             </p>
           </div>

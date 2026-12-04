@@ -64,7 +64,7 @@ function cardClass(variant: string) {
     <div class="px-1 pt-4 md:px-2 md:pt-8">
       <div class="max-w-[820px]">
         <h2 class="type-h2 text-[#0a3f48]">
-          EVERYTHING CONNECTED.<br />FROM SUPPLIER TO SETTLEMENT.
+          EVERYTHING CONNECTED.<br />FROM SUPPLIER TO DELIVERY.
         </h2>
         <p class="type-body-lg mt-4 text-[#2b5c64]">
           International trade involves more than finding a supplier and sending money. Inshippa

@@ -21,8 +21,7 @@ const emit = defineEmits<{
       </h1>
 
       <p class="type-hero-subtitle mx-auto mt-4 max-w-[680px] text-[#b1debe]">
-        Connect with suppliers, organise international purchases and manage cross-border trade
-        payments through one connected platform.
+        Connect with suppliers, pay them anywhere in the world, and manage your trades and logistics.
       </p>
 
       <div class="relative z-20 mt-6 flex flex-wrap items-center justify-center gap-3 md:mt-7">
@@ -31,7 +30,7 @@ const emit = defineEmits<{
           <ArrowRight class="h-4 w-4" />
         </ActionButton>
         <ActionButton variant="secondary" size="lg" to="/platform">
-          Explore the Platform
+          Explore Inshippa
         </ActionButton>
       </div>
     </div>

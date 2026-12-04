@@ -13,6 +13,7 @@ const productAreas = [
   'Supplier networks',
   'Procurement and sourcing workflows',
   'Cross-border payment coordination',
+  'Shipping and Logistics cordination',
   'Trade intelligence and automation',
 ]
 </script>
