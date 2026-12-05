@@ -93,6 +93,7 @@ async function run() {
     '> Your Gateway to Global Trade. Inshippa is a global trade payments and coordination platform connecting supplier relationships, multi-supplier sourcing (Deal Arena), trade records and eligible cross-border payment workflows for Personal and Business buyers.',
     '',
     '## Core Platform Capabilities',
+    '- **Inshippa Orbit** (/orbit): AI-powered trade intelligence and automation ecosystem uniting Document, Sourcing, Risk & Compliance, Payment, Logistics & Fulfilment, Trade Concierge and Trade Analytics capabilities over shared workspace trade context (distinguishing active workflow design from planned provider-gated integrations).',
     '- **Supplier Network** (/platform/supplier-network): Invite existing trading partners privately or browse opt-in public supplier listings. Public listing, verification and payment eligibility are separate statuses.',
     '- **Deal Arena** (/platform/deal-arena): Multi-supplier sourcing within one parent project. Each supplier participates in an isolated private lane; buyers compare offers and award full or split orders into separate supplier-specific order and payment records.',
     '- **Inshippa Pay** (/platform/payments): Coordinate eligible cross-border payment workflows linked to supplier orders. Availability depends on corridor, customer, purpose, compliance checks and provider support.',

@@ -102,14 +102,22 @@ const { openAuth } = useAuthModal()
           </ul>
         </article>
 
-        <article class="rounded-3xl bg-[#032329] p-7 text-white">
-          <ShieldAlert class="h-6 w-6 text-[#81f271]" />
-          <h3 class="mt-4 text-xl font-semibold text-white">Compliance Workflows</h3>
-          <p class="mt-3 text-sm leading-relaxed text-[#b1debe]">
-            Transactions may require verification, screening, supporting documentation and
-            additional review depending on the parties, corridor and transaction. Inshippa does not
-            claim bank or financial-institution licences that have not been established.
-          </p>
+        <article class="flex flex-col justify-between rounded-3xl bg-[#032329] p-7 text-white">
+          <div>
+            <ShieldAlert class="h-6 w-6 text-[#81f271]" />
+            <h3 class="mt-4 text-xl font-semibold text-white">Compliance Workflows & Orbit Oversight</h3>
+            <p class="mt-3 text-sm leading-relaxed text-[#b1debe]">
+              Transactions may require verification, screening, supporting documentation and
+              additional review depending on the parties, corridor and transaction. Orbit Risk &
+              Compliance highlights document and beneficiary discrepancies for human review—without
+              independently certifying suppliers or replacing compliance decisions.
+            </p>
+          </div>
+          <div class="mt-6">
+            <ActionButton variant="secondary" to="/orbit">
+              Inspect Orbit Risk Controls
+            </ActionButton>
+          </div>
         </article>
       </div>
     </section>

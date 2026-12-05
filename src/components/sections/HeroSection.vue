@@ -20,8 +20,9 @@ const emit = defineEmits<{
         YOUR GATEWAY TO<br />GLOBAL TRADE.
       </h1>
 
-      <p class="type-hero-subtitle mx-auto mt-4 max-w-[680px] text-[#b1debe]">
-        Connect with suppliers, pay them anywhere in the world, and manage your trades and logistics.
+      <p class="type-hero-subtitle mx-auto mt-4 max-w-[700px] text-[#b1debe]">
+        Coordinate global trade, facilitate eligible cross-border supplier payments and automate
+        sourcing, documents and fulfilment tracking with Inshippa Orbit.
       </p>
 
       <div class="relative z-20 mt-6 flex flex-wrap items-center justify-center gap-3 md:mt-7">

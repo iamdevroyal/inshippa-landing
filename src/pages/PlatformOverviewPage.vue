@@ -151,6 +151,27 @@ const modules = [
           </div>
         </article>
       </div>
+
+      <!-- Inshippa Orbit Intelligence Layer -->
+      <div
+        class="mx-auto mt-5 flex max-w-[1340px] flex-col items-start justify-between gap-6 rounded-3xl border border-[#81f271]/40 bg-[#032329] p-7 text-white md:flex-row md:items-center md:p-9"
+      >
+        <div class="max-w-[760px]">
+          <span class="text-xs font-semibold uppercase tracking-wider text-[#81f271]">
+            Intelligence Layer · Inshippa Orbit
+          </span>
+          <h3 class="type-h3-dark mt-2 text-white">POWERED BY INSHIPPA ORBIT TRADE INTELLIGENCE.</h3>
+          <p class="type-body mt-2.5 text-[#b1debe]">
+            Orbit connects Document, Sourcing, Risk & Compliance, Payment, Logistics, Concierge and
+            Trade Analytics capabilities across every platform module—reading multilingual trade files
+            and flagging discrepancies for team review.
+          </p>
+        </div>
+        <ActionButton variant="primary" to="/orbit" class="shrink-0">
+          <span>Explore Inshippa Orbit</span>
+          <ArrowRight class="h-4 w-4" />
+        </ActionButton>
+      </div>
     </section>
 
     <!-- Two Account Experiences -->

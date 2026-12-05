@@ -19,6 +19,7 @@ import {
   Layers,
   Mail,
   Menu,
+  Orbit,
   ShieldCheck,
   Sparkles,
   User,
@@ -60,6 +61,7 @@ const iconMap = {
   info: Info,
   briefcase: Briefcase,
   mail: Mail,
+  orbit: Orbit,
 }
 
 function resolveIcon(name: string) {
@@ -147,71 +149,86 @@ const stickyNavClasses = computed(() =>
       />
     </RouterLink>
 
-    <!-- Desktop Segmented Pill Nav (Neema-inspired rounded dark shell) -->
+    <!-- Desktop Segmented Pill Nav (Option A: 5 groups + direct Orbit pill) -->
     <nav
       aria-label="Primary"
       class="hidden items-center gap-0.5 rounded-full border border-white/15 bg-[#032329]/75 p-1 backdrop-blur-md lg:flex"
     >
-      <div
-        v-for="group in PRIMARY_NAV_GROUPS"
-        :key="group.id"
-        class="relative"
-        @mouseenter="openDropdown(group.id)"
-        @mouseleave="scheduleCloseDropdown"
-      >
-        <button
-          type="button"
-          class="type-nav inline-flex items-center gap-1 rounded-full px-4 py-2 text-sm transition"
-          :class="
-            isGroupActive(group) || openGroupId === group.id
-              ? 'bg-[#0a3f48] text-white shadow-sm'
-              : 'text-white/85 hover:text-white'
-          "
-          :aria-expanded="openGroupId === group.id"
-          :aria-controls="`nav-menu-${group.id}`"
-          @click="toggleDropdownClick(group.id)"
-        >
-          <span>{{ group.label }}</span>
-          <ChevronDown
-            class="h-3.5 w-3.5 transition-transform duration-200"
-            :class="{ 'rotate-180': openGroupId === group.id }"
-          />
-        </button>
-
-        <!-- Dropdown Card -->
+      <template v-for="(group, idx) in PRIMARY_NAV_GROUPS" :key="group.id">
         <div
-          v-if="openGroupId === group.id"
-          :id="`nav-menu-${group.id}`"
-          class="absolute left-1/2 top-full z-50 mt-3 w-[340px] -translate-x-1/2 rounded-2xl border border-[#87aeb5]/35 bg-[#032329]/95 p-3 shadow-2xl backdrop-blur-xl"
-          :class="{ 'w-[560px]': group.items.length >= 4 }"
+          class="relative"
+          @mouseenter="openDropdown(group.id)"
+          @mouseleave="scheduleCloseDropdown"
         >
-          <div
-            class="grid gap-1.5"
-            :class="group.items.length >= 4 ? 'grid-cols-2' : 'grid-cols-1'"
+          <button
+            type="button"
+            class="type-nav inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2.5 py-2 text-[13px] transition xl:px-4 xl:text-sm"
+            :class="
+              isGroupActive(group) || openGroupId === group.id
+                ? 'bg-[#0a3f48] text-white shadow-sm'
+                : 'text-white/85 hover:text-white'
+            "
+            :aria-expanded="openGroupId === group.id"
+            :aria-controls="`nav-menu-${group.id}`"
+            @click="toggleDropdownClick(group.id)"
           >
-            <RouterLink
-              v-for="link in group.items"
-              :key="link.to"
-              :to="link.to"
-              class="group flex items-start gap-3 rounded-xl border border-transparent p-3 transition hover:border-[#81f271]/30 hover:bg-[#0a3f48]/80"
-              active-class="border-[#81f271]/40 bg-[#0a3f48]/90"
-              @click="closeAllMenus"
+            <span>{{ group.label }}</span>
+            <ChevronDown
+              class="h-3.5 w-3.5 transition-transform duration-200"
+              :class="{ 'rotate-180': openGroupId === group.id }"
+            />
+          </button>
+
+          <!-- Dropdown Card -->
+          <div
+            v-if="openGroupId === group.id"
+            :id="`nav-menu-${group.id}`"
+            class="absolute left-1/2 top-full z-50 mt-3 w-[340px] -translate-x-1/2 rounded-2xl border border-[#87aeb5]/35 bg-[#032329]/95 p-3 shadow-2xl backdrop-blur-xl"
+            :class="{ 'w-[560px]': group.items.length >= 4 }"
+          >
+            <div
+              class="grid gap-1.5"
+              :class="group.items.length >= 4 ? 'grid-cols-2' : 'grid-cols-1'"
             >
-              <span
-                class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#0a3f48] text-[#81f271] transition group-hover:bg-[#81f271] group-hover:text-[#032329]"
+              <RouterLink
+                v-for="link in group.items"
+                :key="link.to"
+                :to="link.to"
+                class="group flex items-start gap-3 rounded-xl border border-transparent p-3 transition hover:border-[#81f271]/30 hover:bg-[#0a3f48]/80"
+                active-class="border-[#81f271]/40 bg-[#0a3f48]/90"
+                @click="closeAllMenus"
               >
-                <component :is="resolveIcon(link.icon)" class="h-4 w-4" />
-              </span>
-              <span>
-                <span class="block text-sm font-semibold text-white">{{ link.label }}</span>
-                <span class="mt-0.5 block text-xs leading-relaxed text-[#b1debe]">
-                  {{ link.description }}
+                <span
+                  class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#0a3f48] text-[#81f271] transition group-hover:bg-[#81f271] group-hover:text-[#032329]"
+                >
+                  <component :is="resolveIcon(link.icon)" class="h-4 w-4" />
                 </span>
-              </span>
-            </RouterLink>
+                <span>
+                  <span class="block text-sm font-semibold text-white">{{ link.label }}</span>
+                  <span class="mt-0.5 block text-xs leading-relaxed text-[#b1debe]">
+                    {{ link.description }}
+                  </span>
+                </span>
+              </RouterLink>
+            </div>
           </div>
         </div>
-      </div>
+
+        <RouterLink
+          v-if="idx === 0"
+          to="/orbit"
+          class="type-nav inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-2.5 py-2 text-[13px] transition xl:px-4 xl:text-sm"
+          :class="
+            route.path === '/orbit'
+              ? 'bg-[#81f271] text-[#032329] shadow-sm'
+              : 'text-[#81f271] hover:bg-[#0a3f48]/80 hover:text-white'
+          "
+          @click="closeAllMenus"
+        >
+          <Orbit class="h-3.5 w-3.5" aria-hidden="true" />
+          <span>Orbit</span>
+        </RouterLink>
+      </template>
     </nav>
 
     <!-- Desktop Account Actions -->
@@ -263,19 +280,32 @@ const stickyNavClasses = computed(() =>
         aria-label="Sticky primary links"
         class="hidden items-center gap-0.5 rounded-full border border-white/10 bg-[#032329]/60 p-1 lg:flex"
       >
-        <RouterLink
-          v-for="group in PRIMARY_NAV_GROUPS"
-          :key="group.id"
-          :to="group.basePath"
-          class="type-nav rounded-full px-3.5 py-1.5 text-sm transition"
-          :class="
-            isGroupActive(group)
-              ? 'bg-[#0a3f48] text-white'
-              : 'text-white/85 hover:text-white'
-          "
-        >
-          {{ group.label }}
-        </RouterLink>
+        <template v-for="(group, idx) in PRIMARY_NAV_GROUPS" :key="group.id">
+          <RouterLink
+            :to="group.basePath"
+            class="type-nav whitespace-nowrap rounded-full px-2.5 py-1.5 text-[13px] transition xl:px-3.5 xl:text-sm"
+            :class="
+              isGroupActive(group)
+                ? 'bg-[#0a3f48] text-white'
+                : 'text-white/85 hover:text-white'
+            "
+          >
+            {{ group.label }}
+          </RouterLink>
+          <RouterLink
+            v-if="idx === 0"
+            to="/orbit"
+            class="type-nav inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2.5 py-1.5 text-[13px] transition xl:px-3.5 xl:text-sm"
+            :class="
+              route.path === '/orbit'
+                ? 'bg-[#81f271] text-[#032329]'
+                : 'text-[#81f271] hover:bg-[#0a3f48]/80 hover:text-white'
+            "
+          >
+            <Orbit class="h-3.5 w-3.5" aria-hidden="true" />
+            <span>Orbit</span>
+          </RouterLink>
+        </template>
       </nav>
 
       <div class="flex shrink-0 items-center gap-2">
@@ -326,6 +356,20 @@ const stickyNavClasses = computed(() =>
       </div>
 
       <nav class="mt-6 flex-1 space-y-2.5 overflow-y-auto pr-1">
+        <RouterLink
+          to="/orbit"
+          class="flex min-h-[48px] items-center justify-between rounded-2xl border border-[#81f271]/40 bg-[#0a3f48]/75 px-4 py-3 text-base font-semibold text-[#81f271]"
+          @click="closeAllMenus"
+        >
+          <span class="inline-flex items-center gap-2">
+            <Orbit class="h-4 w-4" aria-hidden="true" />
+            <span>Inshippa Orbit</span>
+          </span>
+          <span class="rounded-full bg-[#81f271] px-2.5 py-0.5 text-[11px] font-bold text-[#032329]">
+            AI Intelligence
+          </span>
+        </RouterLink>
+
         <div
           v-for="group in PRIMARY_NAV_GROUPS"
           :key="group.id"

@@ -97,6 +97,10 @@ const selectedPreset = computed(
 
           <p class="max-w-[520px] text-xs leading-relaxed text-[#b1debe] md:text-sm">
             {{ selectedPreset.note }}
+            <RouterLink to="/orbit" class="ml-1 font-semibold text-[#81f271] underline underline-offset-2">
+              Orbit Payment Intelligence
+            </RouterLink>
+            validates approved invoices against payment instructions before eligible settlement.
           </p>
         </div>
       </div>

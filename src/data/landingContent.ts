@@ -62,25 +62,25 @@ export const HERO_CAPABILITY_CARDS: CapabilityHighlight[] = [
   {
     id: 'supplier-network',
     title: 'Supplier Network',
-    description: 'Discover public suppliers or bring your existing suppliers onto Inshippa.',
+    description: 'Discover opt-in public suppliers or bring trusted trading partners into one workspace.',
     icon: 'globe',
   },
   {
     id: 'multi-supplier-sourcing',
-    title: 'Multi-Supplier Sourcing',
-    description: 'Manage competitive sourcing across multiple supplier relationships.',
+    title: 'Deal Arena & Orbit',
+    description: 'Run private multi-supplier sourcing with Orbit quote analysis and spec comparison.',
     icon: 'git-branch',
   },
   {
     id: 'cross-border-payments',
-    title: 'Cross-Border Payments',
-    description: 'Pay suppliers directly with your local currency',
+    title: 'Financial Infrastructure',
+    description: 'Coordinate eligible cross-border supplier payments with Orbit invoice matching.',
     icon: 'arrow-left-right',
   },
   {
     id: 'trade-visibility',
     title: 'Trade Management',
-    description: 'Keep purchase records, shipping logistics and transaction progress connected.',
+    description: 'Connect trade documents, risk checks and fulfilment tracking powered by Orbit.',
     icon: 'file-check',
   },
 ]
@@ -88,43 +88,43 @@ export const HERO_CAPABILITY_CARDS: CapabilityHighlight[] = [
 export const PLATFORM_BENTO_CARDS: BentoCard[] = [
   {
     id: 'bento-supplier-network',
-    eyebrow: 'Existing Suppliers First',
+    eyebrow: 'Existing Suppliers First · Orbit Sourcing',
     title: 'Supplier Network',
     description:
-      'Find suppliers through optional public discovery or invite partners you already trade with. Listing, verification and payment eligibility remain separate, controlled statuses.',
+      'Invite existing suppliers privately or browse opt-in public discovery. Orbit Sourcing Intelligence helps interpret buyer needs and surface relevant supplier capabilities while listing, verification and eligibility stay separate.',
     icon: 'users',
     variant: 'dark',
   },
   {
     id: 'bento-deal-arena',
-    eyebrow: 'Private Lanes · Zero Leakage',
+    eyebrow: 'Private Lanes · Orbit Comparison',
     title: 'Multi-Supplier Deal Arena',
     description:
-      'Organise sourcing requirements, engage multiple suppliers in isolated private lanes, compare quotations side by side and award full or split orders.',
+      'Engage multiple suppliers in isolated private lanes within one project. Orbit normalises quotations, extracts specifications and flags price variances so you can award full or split orders cleanly.',
     icon: 'layers',
     variant: 'dark',
   },
   {
     id: 'bento-inshippa-pay',
-    title: 'Inshippa Pay',
+    title: 'Inshippa Pay + Payment Intelligence',
     description:
-      'Pay your suppliers directly with your currency with clear status tracking linked to your supplier order.',
+      'Coordinate eligible cross-border supplier payments linked directly to orders, while Orbit validates invoice totals, checks beneficiary consistency and monitors payout status.',
     icon: 'wallet',
     variant: 'lime',
   },
   {
     id: 'bento-trade-records',
-    title: 'Trade Records',
+    title: 'Trade Records + Document Intelligence',
     description:
-      'Keep relevant quotations, purchase orders, payment updates, trade documents and fulfilment milestones connected in one place.',
+      'Keep quotations, purchase orders and shipping paperwork aligned. Orbit extracts structured bilingual (EN/ZH) fields, classifies files and tracks document versions.',
     icon: 'folder-kanban',
     variant: 'mint-mid',
   },
   {
     id: 'bento-controlled-rollout',
-    title: 'Structured Coordination',
+    title: 'Proactive Intelligence & Concierge',
     description:
-      'Move beyond fragmented chats and spreadsheets without losing control of supplier relationships, approvals or commercial terms.',
+      'Move beyond fragmented spreadsheets. Orbit watches for missing shipping docs, revised invoices and discrepancy flags—surfacing recommendations under human approval.',
     icon: 'check-circle',
     variant: 'mint-pale',
   },
@@ -142,38 +142,38 @@ export const WORKFLOW_STEPS: WorkflowStep[] = [
   },
   {
     number: '02',
-    title: 'Organise your purchase',
+    title: 'Organise & structure your purchase',
     summary: '',
     detail:
-      'Capture product specifications, quantities, target delivery windows and required trade documents inside a single parent sourcing project.',
-    artifactLabel: 'Parent Sourcing Project #SP-104',
+      'Capture product specifications, quantities and timelines inside one parent sourcing project while Orbit Document Intelligence structures uploaded quotes and files.',
+    artifactLabel: 'Parent Project #SP-104 · Orbit Extraction',
     statusBadge: 'Specification Ready',
   },
   {
     number: '03',
-    title: 'Compare and agree',
+    title: 'Compare offers & spot discrepancies',
     summary: '',
     detail:
-      'Receive private quotations from each invited supplier inside its own private lane. Compare, negotiate commercial terms side by side and award one supplier or split across several.',
-    artifactLabel: 'Consolidated Buyer Comparison',
+      'Receive supplier quotations inside isolated private lanes. Orbit compares unit terms, normalises specs and flags price or invoice anomalies before full or split award.',
+    artifactLabel: 'Deal Arena + Orbit Comparison',
     statusBadge: 'Split or Full Award',
   },
   {
     number: '04',
-    title: 'Coordinate payment',
+    title: 'Coordinate eligible payments',
     summary: '',
     detail:
-      'Obtain an eligible payment quote and initiate payment, review quote details and link the payment workflow directly to the awarded supplier order.',
-    artifactLabel: 'Route Quote & Beneficiary Check',
+      'Obtain an available payment quote where corridor rules are satisfied. Orbit Payment Intelligence validates invoice-to-order totals and beneficiary consistency.',
+    artifactLabel: 'Route Quote & Orbit Validation',
     statusBadge: 'Eligible Route Workflow',
   },
   {
     number: '05',
-    title: 'Follow the transaction',
+    title: 'Follow fulfilment & analytics',
     summary: '',
     detail:
-      'Track payment progress, keep invoices, purchase records, payment status updates and fulfilment milestones connected to each supplier-specific order.',
-    artifactLabel: 'Linked Order & Fulfilment Log',
+      'Track payment progress, reconcile packing lists against orders and turn completed supplier cycles into clearer procurement analytics.',
+    artifactLabel: 'Linked Order & Orbit Insights',
     statusBadge: 'End-to-End Record',
   },
 ]

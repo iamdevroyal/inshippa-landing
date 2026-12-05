@@ -114,13 +114,17 @@ const steps = [
             <p class="type-body mt-3 text-[#b1debe]">
               International payment capabilities depend on supported corridors, currencies,
               transaction purpose, beneficiary requirements, applicable compliance processes and
-              payment-provider availability.
+              payment-provider availability. Orbit Payment Intelligence assists by matching approved
+              invoices against payment instructions and surfacing anomalies prior to payout submission.
             </p>
           </div>
-          <div class="mt-6">
+          <div class="mt-6 flex flex-wrap gap-3">
             <ActionButton variant="primary" to="/contact">
               <span>Ask About Your Corridor</span>
               <ArrowRight class="h-4 w-4" />
+            </ActionButton>
+            <ActionButton variant="secondary" to="/orbit">
+              Orbit Payment Intelligence
             </ActionButton>
           </div>
         </article>

@@ -140,13 +140,18 @@ const profileFields = [
             </h2>
             <p class="type-body mt-3 text-[#b1debe]">
               Once connected, suppliers can participate in relevant buyer engagements, respond to
-              sourcing requirements and manage private commercial conversations inside Deal Arena.
+              sourcing requirements and manage private commercial conversations inside Deal Arena—with
+              Orbit Sourcing Intelligence helping match capabilities and surface supplier profile
+              insights.
             </p>
           </div>
-          <div class="mt-6">
+          <div class="mt-6 flex flex-wrap gap-3">
             <ActionButton variant="primary" to="/platform/deal-arena">
               <span>Explore Deal Arena</span>
               <ArrowRight class="h-4 w-4" />
+            </ActionButton>
+            <ActionButton variant="secondary" to="/orbit">
+              Orbit Sourcing
             </ActionButton>
           </div>
         </article>

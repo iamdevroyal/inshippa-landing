@@ -2,6 +2,7 @@ import type { RouteRecordRaw } from 'vue-router'
 import type { RouteSeoMeta } from '@/seo/types'
 import HomePage from '@/pages/HomePage.vue'
 import PlatformOverviewPage from '@/pages/PlatformOverviewPage.vue'
+import OrbitPage from '@/pages/OrbitPage.vue'
 import SupplierNetworkPage from '@/pages/SupplierNetworkPage.vue'
 import DealArenaPage from '@/pages/DealArenaPage.vue'
 import InshippaPayPage from '@/pages/InshippaPayPage.vue'
@@ -38,9 +39,27 @@ export const publicRoutes: RouteRecordRaw[] = [
       seo: {
         title: 'Inshippa — Your Gateway to Global Trade',
         description:
-          'Connect with suppliers, organise international purchases, compare multi-supplier quotations and manage cross-border trade workflows through one connected platform.',
+          'Global trade coordination, eligible cross-border payment workflows and AI-powered trade intelligence through Inshippa Orbit.',
         schemaType: 'WebPage',
         priority: '1.0',
+        changefreq: 'weekly',
+      },
+    },
+  },
+  {
+    path: '/orbit',
+    name: 'orbit',
+    component: OrbitPage,
+    meta: {
+      seo: {
+        title: 'Inshippa Orbit | AI-Powered Trade Intelligence and Automation',
+        description:
+          'Discover Inshippa Orbit, the AI-powered intelligence ecosystem connecting trade documentation, sourcing, supplier assessment, payments and fulfilment.',
+        breadcrumbs: [
+          { name: 'Home', path: '/' },
+          { name: 'Inshippa Orbit', path: '/orbit' },
+        ],
+        priority: '0.9',
         changefreq: 'weekly',
       },
     },

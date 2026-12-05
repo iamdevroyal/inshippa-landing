@@ -92,7 +92,12 @@ const { openAuth } = useAuthModal()
             </li>
           </ul>
           <p class="mt-4 text-xs text-[#2b5c64]">
-            Connected eligible payment workflows link directly to each supplier-specific order.
+            Connected eligible payment workflows link directly to each supplier-specific order,
+            supported by
+            <RouterLink to="/orbit" class="font-semibold text-[#0a3f48] underline underline-offset-2">
+              Inshippa Orbit
+            </RouterLink>
+            analytics and proactive discrepancy checks.
           </p>
         </article>
       </div>

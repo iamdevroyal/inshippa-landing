@@ -80,3 +80,74 @@ export interface FooterColumn {
   heading: string
   links: { label: string; href: string; action?: 'auth' | 'contact' | 'legal' }[]
 }
+
+export interface PlatformPillar {
+  id: 'coordination' | 'financial' | 'orbit'
+  eyebrow: string
+  title: string
+  summary: string
+  points: string[]
+  to: string
+  ctaLabel: string
+}
+
+export interface RibbonCapabilityItem {
+  label: string
+  tag: string
+  icon: string
+}
+
+export interface OrbitCharacteristic {
+  id: string
+  title: string
+  description: string
+  icon: string
+}
+
+export interface OrbitCapability {
+  id: string
+  code: string
+  title: string
+  shortTitle: string
+  description: string
+  icon: string
+  statusBadge: string
+  capabilities: string[]
+  collaboratesWith: string[]
+  boundaryNote: string
+}
+
+export interface OrbitArchitectureLayer {
+  id: string
+  step: string
+  name: string
+  role: string
+  detail: string
+  items: string[]
+}
+
+export interface OrbitWorkflowStage {
+  number: string
+  stage: string
+  title: string
+  platformAction: string
+  orbitAction: string
+  capabilitiesUsed: string[]
+  statusLabel: string
+}
+
+export interface OrbitNotificationExample {
+  id: string
+  title: string
+  whatHappened: string
+  detectedBy: string
+  recommendedAction: string
+  severity: 'attention' | 'review' | 'info'
+  availabilityLabel: string
+  recordRef: string
+}
+
+export interface OrbitSegmentBenefit {
+  segment: string
+  focus: string
+}

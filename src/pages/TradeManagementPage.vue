@@ -58,13 +58,22 @@ const recordItems = [
           </div>
         </div>
 
-        <div class="rounded-3xl bg-[#032329] p-7 text-white md:p-9 lg:col-span-5">
-          <h2 class="type-h3-dark text-white">SEPARATE RECORDS, CONNECTED OVERVIEW.</h2>
-          <p class="type-body mt-3 text-[#b1debe]">
-            When a multi-supplier sourcing project results in split awards, each awarded supplier
-            receives an independent order, beneficiary record, payment log and document set—while
-            staying linked to the parent sourcing project for a unified overview.
-          </p>
+        <div class="flex flex-col justify-between rounded-3xl bg-[#032329] p-7 text-white md:p-9 lg:col-span-5">
+          <div>
+            <h2 class="type-h3-dark text-white">SEPARATE RECORDS + ORBIT DOCUMENT INTELLIGENCE.</h2>
+            <p class="type-body mt-3 text-[#b1debe]">
+              When a multi-supplier sourcing project results in split awards, each awarded supplier
+              receives an independent order, beneficiary record, payment log and document set—while
+              Orbit extracts multilingual PDFs, reconciles packing lists and flags missing paperwork
+              before fulfilment stalls.
+            </p>
+          </div>
+          <div class="mt-6">
+            <ActionButton variant="primary" to="/orbit">
+              <span>Explore Document & Logistics AI</span>
+              <ArrowRight class="h-4 w-4" />
+            </ActionButton>
+          </div>
         </div>
       </div>
     </section>

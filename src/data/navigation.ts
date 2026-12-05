@@ -60,6 +60,12 @@ export const PRIMARY_NAV_GROUPS: PrimaryNavGroup[] = [
         to: '/platform/trade-management',
         icon: 'folder-kanban',
       },
+      {
+        label: 'Inshippa Orbit',
+        description: 'AI-powered trade intelligence across documents, sourcing, risk and payouts.',
+        to: '/orbit',
+        icon: 'orbit',
+      },
     ],
   },
   {
@@ -185,6 +191,7 @@ export const GLOBAL_FOOTER_COLUMNS: FooterColumnGroup[] = [
     heading: 'Platform',
     links: [
       { label: 'Platform Overview', to: '/platform' },
+      { label: 'Inshippa Orbit', to: '/orbit' },
       { label: 'Supplier Network', to: '/platform/supplier-network' },
       { label: 'Deal Arena', to: '/platform/deal-arena' },
       { label: 'Inshippa Pay', to: '/platform/payments' },

@@ -38,8 +38,14 @@ const { openAuth } = useAuthModal()
             When a purchase involves multiple suppliers, product lines, quotations and commercial
             discussions, managing everything across disconnected channels becomes hard to control.
             Deal Arena gives the buyer one parent sourcing project with separate supplier
-            engagements.
+            engagements—assisted by Orbit quotation comparison and document reconciliation.
           </p>
+          <div class="mt-5">
+            <ActionButton variant="outline" to="/orbit">
+              <span>See Orbit Sourcing & Document Intelligence</span>
+              <ArrowRight class="h-4 w-4" />
+            </ActionButton>
+          </div>
         </article>
 
         <article class="rounded-3xl bg-[#032329] p-7 text-white md:p-9">

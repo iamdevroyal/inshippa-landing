@@ -3,6 +3,7 @@ import { useAuthModal } from '@/composables/useAuthModal'
 import LandingLayout from '@/layouts/LandingLayout.vue'
 import HeroSection from '@/components/sections/HeroSection.vue'
 import PlatformIntroSection from '@/components/sections/PlatformIntroSection.vue'
+import OrbitShowcaseSection from '@/components/sections/OrbitShowcaseSection.vue'
 import HowItWorksSection from '@/components/sections/HowItWorksSection.vue'
 import DealArenaSection from '@/components/sections/DealArenaSection.vue'
 import GlobalTradeSection from '@/components/sections/GlobalTradeSection.vue'
@@ -17,6 +18,7 @@ const { openAuth } = useAuthModal()
   <LandingLayout>
     <HeroSection @open-auth="openAuth" />
     <PlatformIntroSection />
+    <OrbitShowcaseSection />
     <HowItWorksSection @open-auth="openAuth" />
     <DealArenaSection />
     <GlobalTradeSection />

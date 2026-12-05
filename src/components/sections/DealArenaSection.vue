@@ -185,10 +185,13 @@ const perspective = ref<'buyer' | 'supplier'>('buyer')
               <Split class="h-4 w-4" />
             </span>
             <p class="text-xs leading-relaxed text-[#eef8fa] md:text-sm">
-              <strong class="text-white">Separate Supplier-Specific Records:</strong>
+              <strong class="text-white">Separate Supplier-Specific Records + Orbit Intelligence:</strong>
               Awarded lanes generate distinct orders (<code class="text-[#81f271]">#PO-104A</code>,
-              <code class="text-[#81f271]">#PO-104B</code>), beneficiary checks, payment records and
-              fulfilment logs—never a public bidding marketplace.
+              <code class="text-[#81f271]">#PO-104B</code>), while
+              <RouterLink to="/orbit" class="text-[#81f271] underline underline-offset-2">
+                Inshippa Orbit
+              </RouterLink>
+              assists with quotation comparison, document reconciliation and offer variance checks across private lanes.
             </p>
           </div>
           <ActionButton variant="primary" to="/platform/deal-arena" class="shrink-0">
