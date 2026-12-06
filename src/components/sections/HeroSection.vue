@@ -17,11 +17,11 @@ const emit = defineEmits<{
 
     <div class="mx-auto max-w-[1385px] px-4 pb-6 pt-8 text-center md:px-10 md:pb-8 md:pt-12">
       <h1 class="type-display mx-auto max-w-[780px] text-white">
-        YOUR GATEWAY TO<br />GLOBAL TRADE.
+        NEW STANDARD IN<br />GLOBAL TRADE.
       </h1>
 
       <p class="type-hero-subtitle mx-auto mt-4 max-w-[700px] text-[#b1debe]">
-        Coordinate global trade, facilitate eligible cross-border supplier payments and automate
+        Coordinate global trade, send cross-border supplier payments and automate
         sourcing, documents and fulfilment tracking with Inshippa Orbit.
       </p>
 
