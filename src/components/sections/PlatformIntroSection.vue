@@ -78,7 +78,7 @@ function cardClass(variant: string) {
     >
       <div class="px-5 md:px-10">
         <p class="text-xs font-semibold uppercase tracking-[0.18em] text-[#b1debe]">
-          One Connected Trade Architecture · Coordination · Financial Infrastructure · Orbit AI
+          One Connected Trade Ecosystem
         </p>
       </div>
 
@@ -109,110 +109,55 @@ function cardClass(variant: string) {
                 <component :is="getIcon(item.icon)" class="h-3.5 w-3.5" aria-hidden="true" />
               </span>
               <span>{{ item.label }}</span>
-              <span
-                class="rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider"
-                :class="
-                  item.tag === 'Orbit AI'
-                    ? 'bg-[#81f271] text-[#032329]'
-                    : 'bg-[#032329]/80 text-[#b1debe]'
-                "
-              >
-                {{ item.tag }}
-              </span>
             </div>
           </template>
         </div>
       </div>
     </div>
 
-    <!-- Three Connected Pillars Overview -->
+    <!-- Three Connected Pillars Bar + Bento Intro -->
     <div class="px-1 pt-2 md:px-2 md:pt-4">
-      <div class="max-w-[860px]">
-        <h2 class="type-h2 text-[#0a3f48]">
-          TRADE INFRASTRUCTURE, PAYMENTS AND INTELLIGENCE IN ONE SYSTEM.
-        </h2>
-        <p class="type-body-lg mt-4 text-[#2b5c64]">
-          Inshippa coordinates international sourcing and trade records, facilitates eligible
-          cross-border payments, and brings trade-wide intelligence through Inshippa Orbit.
-        </p>
-      </div>
+      <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+        <div class="max-w-[540px]">
+          <h2 class="type-h2 text-[#0a3f48]">HOW INSHIPPA WORKS FOR YOU.</h2>
+          <p class="type-body-lg mt-2.5 text-[#2b5c64]">
+            Trade coordination, eligible payments and Orbit intelligence in one connected flow.
+          </p>
+        </div>
 
-      <div class="mt-7 grid grid-cols-1 gap-4 lg:grid-cols-3">
-        <article
-          v-for="pillar in PLATFORM_PILLARS"
-          :key="pillar.id"
-          class="flex flex-col justify-between rounded-3xl border p-6 transition md:p-7"
-          :class="
-            pillar.id === 'orbit'
-              ? 'border-[#81f271]/50 bg-[#032329] text-white shadow-lg'
-              : 'border-[#0a3f48]/12 bg-[#f6faf9] text-[#032329]'
-          "
-        >
-          <div>
-            <div class="flex items-center justify-between gap-2">
-              <span
-                class="text-xs font-semibold uppercase tracking-wider"
-                :class="pillar.id === 'orbit' ? 'text-[#81f271]' : 'text-[#1f5862]'"
-              >
-                {{ pillar.eyebrow }}
-              </span>
-              <span
-                class="flex h-9 w-9 items-center justify-center rounded-full"
-                :class="
-                  pillar.id === 'orbit'
-                    ? 'bg-[#81f271] text-[#032329]'
-                    : 'bg-[#0a3f48] text-[#81f271]'
-                "
-              >
-                <component :is="pillarIconMap[pillar.id]" class="h-4 w-4" aria-hidden="true" />
-              </span>
-            </div>
-
-            <h3
-              class="mt-4 text-xl font-semibold"
-              :class="pillar.id === 'orbit' ? 'text-white' : 'text-[#0a3f48]'"
-            >
-              {{ pillar.title }}
-            </h3>
-            <p
-              class="mt-2 text-sm leading-relaxed"
-              :class="pillar.id === 'orbit' ? 'text-[#eef8fa]/85' : 'text-[#1f5862]'"
-            >
-              {{ pillar.summary }}
-            </p>
-
-            <ul class="mt-4 space-y-1.5 text-xs">
-              <li
-                v-for="pt in pillar.points"
-                :key="pt"
-                class="flex items-center gap-2"
-                :class="pillar.id === 'orbit' ? 'text-[#b1debe]' : 'text-[#032329]'"
-              >
-                <CheckCircle2
-                  class="h-3.5 w-3.5 shrink-0"
-                  :class="pillar.id === 'orbit' ? 'text-[#81f271]' : 'text-[#0a3f48]'"
-                  aria-hidden="true"
-                />
-                <span>{{ pt }}</span>
-              </li>
-            </ul>
-          </div>
-
-          <div class="mt-6">
-            <RouterLink
-              :to="pillar.to"
-              class="inline-flex items-center gap-1.5 text-xs font-semibold underline underline-offset-4 transition"
+        <div class="grid grid-cols-1 gap-2.5 sm:grid-cols-3 lg:max-w-[680px]">
+          <RouterLink
+            v-for="pillar in PLATFORM_PILLARS"
+            :key="pillar.id"
+            :to="pillar.to"
+            class="flex items-center gap-2.5 rounded-2xl border px-3.5 py-2.5 transition"
+            :class="
+              pillar.id === 'orbit'
+                ? 'border-[#81f271]/50 bg-[#032329] text-white hover:bg-[#07353d]'
+                : 'border-[#0a3f48]/15 bg-[#f6faf9] text-[#032329] hover:border-[#0a3f48]/35'
+            "
+          >
+            <span
+              class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full"
               :class="
                 pillar.id === 'orbit'
-                  ? 'text-[#81f271] hover:text-white'
-                  : 'text-[#0a3f48] hover:text-[#032329]'
+                  ? 'bg-[#81f271] text-[#032329]'
+                  : 'bg-[#0a3f48] text-[#81f271]'
               "
             >
-              <span>{{ pillar.ctaLabel }}</span>
-              <ArrowRight class="h-3.5 w-3.5" aria-hidden="true" />
-            </RouterLink>
-          </div>
-        </article>
+              <component :is="pillarIconMap[pillar.id]" class="h-4 w-4" aria-hidden="true" />
+            </span>
+            <span class="min-w-0">
+              <span class="block truncate text-xs font-semibold sm:text-sm">{{ pillar.title }}</span>
+              <span
+                class="block truncate text-[11px]"
+                :class="pillar.id === 'orbit' ? 'text-[#81f271]' : 'text-[#1f5862]'"
+              >
+                {{ pillar.eyebrow.split('·')[1]?.trim() }}
+              </span>
+            </span>
+          </RouterLink>
+        </div>
       </div>
     </div>
 
@@ -344,7 +289,7 @@ function cardClass(variant: string) {
 }
 
 .orbit-ribbon-track {
-  animation: orbitRibbonMarquee 34s linear infinite;
+  animation: orbitRibbonMarquee 60s linear infinite;
   will-change: transform;
 }
 

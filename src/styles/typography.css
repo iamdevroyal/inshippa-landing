@@ -16,19 +16,14 @@
   font-family: var(--font-monigue);
   font-weight: 400;
   text-transform: uppercase;
-  line-height: 0.92;
+  line-height: 0.94;
   letter-spacing: 0.01em;
-  font-size: calc(2.625rem * var(--a11y-text-scale)); /* 42px small mobile */
-}
-
-@media (min-width: 26rem) {
-  .type-display {
-    font-size: calc(3rem * var(--a11y-text-scale)); /* 48px mobile */
-  }
+  font-size: calc(clamp(2.05rem, 9.6vw, 3.15rem) * var(--a11y-text-scale));
 }
 
 @media (min-width: 48rem) {
   .type-display {
+    line-height: 0.92;
     font-size: calc(4.75rem * var(--a11y-text-scale)); /* 76px tablet */
   }
 }

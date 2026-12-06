@@ -5,7 +5,7 @@ import AccessibilityWidget from '@/components/navigation/AccessibilityWidget.vue
 
 <template>
   <div class="page-shell min-h-screen bg-white">
-    <main class="mx-auto flex max-w-[1385px] flex-col gap-16 pb-16 md:gap-24 md:pb-24">
+    <main class="mx-auto flex max-w-[1385px] flex-col gap-12 pb-12 md:gap-18 md:pb-18">
       <slot />
     </main>
 

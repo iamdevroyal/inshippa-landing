@@ -17,12 +17,12 @@ const emit = defineEmits<{
 
     <div class="mx-auto max-w-[1385px] px-4 pb-6 pt-8 text-center md:px-10 md:pb-8 md:pt-12">
       <h1 class="type-display mx-auto max-w-[780px] text-white">
-        NEW STANDARD IN<br />GLOBAL TRADE.
+        <span class="block whitespace-nowrap">NEW STANDARD IN</span>
+        <span class="block whitespace-nowrap">GLOBAL TRADE.</span>
       </h1>
 
-      <p class="type-hero-subtitle mx-auto mt-4 max-w-[700px] text-[#b1debe]">
-        Coordinate global trade, send cross-border supplier payments and automate
-        sourcing, documents and fulfilment tracking with Inshippa Orbit.
+      <p class="type-hero-subtitle mx-auto mt-4 max-w-[660px] text-[#b1debe]">
+        Trade coordination, cross border payments and AI trade intelligence.
       </p>
 
       <div class="relative z-20 mt-6 flex flex-wrap items-center justify-center gap-3 md:mt-7">

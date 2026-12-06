@@ -33,8 +33,7 @@ const selectedPreset = computed(
         </div>
 
         <p class="type-body max-w-[420px] text-[#eef8fa]/90">
-          Designed for global trade coordination—keeping cross-border supplier purchasing,
-          currencies, trade documentation and eligible payment records aligned.
+          Keep cross-border purchasing, documents and eligible supplier payouts aligned.
         </p>
 
         <div class="shrink-0">

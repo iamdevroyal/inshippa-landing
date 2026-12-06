@@ -19,13 +19,12 @@ const { setRevealRef, isRevealed } = useScrollReveal()
     class="reveal-section scroll-mt-24 px-2 py-4 md:scroll-mt-28 md:px-6"
   >
     <div class="mx-auto max-w-[1340px]">
-      <div class="max-w-[760px]">
+      <div class="max-w-[720px]">
         <h2 class="type-h2 text-[#0a3f48]">
-          TWO EXPERIENCES. DESIGNED FOR HOW YOU TRADE.
+          TWO EXPERIENCES. BUILT FOR HOW YOU TRADE.
         </h2>
-        <p class="type-body-lg mt-4 text-[#1f5862]">
-          Whether you are sourcing individually or managing commercial purchasing across teams,
-          Inshippa supports both Personal and Business accounts.
+        <p class="type-body-lg mt-3 text-[#1f5862]">
+          Start with Personal or manage team procurement with Business.
         </p>
       </div>
 

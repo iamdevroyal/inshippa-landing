@@ -30,8 +30,7 @@ function getIcon(name: string) {
       <div class="lg:col-span-5">
         <h2 class="type-h2 text-[#0a3f48]">BUILT AROUND TRANSPARENCY AND CONTROL.</h2>
         <p class="type-body-lg mt-4 text-[#1f5862]">
-          Clear distinctions between supplier listing, business verification and payment route
-          eligibility—paired with Orbit discrepancy alerts and human compliance oversight at every step.
+          Distinct verification statuses paired with Orbit discrepancy alerts and human review.
         </p>
         <div class="mt-7 flex flex-wrap items-center gap-3">
           <ActionButton variant="primary" to="/trust">

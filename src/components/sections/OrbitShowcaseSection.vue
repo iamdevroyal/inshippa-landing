@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { computed, ref } from 'vue'
 import {
   ArrowRight,
   BarChart3,
@@ -20,6 +21,12 @@ import ActionButton from '@/components/buttons/ActionButton.vue'
 import OrbitNetworkVisual from '@/components/orbit/OrbitNetworkVisual.vue'
 
 const { setRevealRef, isRevealed } = useScrollReveal()
+
+const activeCapId = ref(ORBIT_CAPABILITIES[0]!.id)
+
+const activeCap = computed(
+  () => ORBIT_CAPABILITIES.find((c) => c.id === activeCapId.value) ?? ORBIT_CAPABILITIES[0]!,
+)
 
 const charIcons = {
   network: Network,
@@ -44,7 +51,7 @@ const capIcons = {
     id="orbit"
     :ref="setRevealRef"
     :data-revealed="isRevealed"
-    class="reveal-section rounded-section scroll-mt-24 bg-[#032329] px-5 py-12 text-white md:scroll-mt-28 md:px-12 md:py-16"
+    class="reveal-section rounded-section scroll-mt-24 bg-[#032329] px-5 py-10 text-white md:scroll-mt-28 md:px-12 md:py-14"
     style="
       background-image:
         radial-gradient(circle at 18% 18%, rgba(129, 242, 113, 0.12) 0%, rgba(3, 35, 41, 0) 48%),
@@ -53,118 +60,92 @@ const capIcons = {
   >
     <div class="mx-auto max-w-[1280px]">
       <div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-10">
-        <!-- Left Copy + 4 Characteristics -->
-        <div class="lg:col-span-7">
+        <!-- Left Copy + Compact 4 Characteristics -->
+        <div class="lg:col-span-6">
           <span
             class="inline-flex items-center gap-2 rounded-full border border-[#81f271]/35 bg-[#0a3f48] px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-[#81f271]"
           >
             <Orbit class="h-3.5 w-3.5" aria-hidden="true" />
-            Inshippa Orbit · Trade Intelligence Ecosystem
+            Inshippa Orbit
           </span>
 
           <h2 class="type-h2 mt-4 text-white">THE INTELLIGENCE BEHIND EVERY TRADE.</h2>
           <p class="type-body-lg mt-3 text-[#b1debe]">
-            Meet Inshippa Orbit, the intelligence and automation ecosystem connecting sourcing,
-            suppliers, documents, payments and fulfilment. It helps businesses understand their trade
-            activities, identify important discrepancies and coordinate international transactions with
-            greater clarity.
+            Connect sourcing, documents, payments and fulfilment with AI built around your trade context.
           </p>
 
-          <div class="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
-            <article
+          <div class="mt-6 grid grid-cols-2 gap-2.5">
+            <div
               v-for="item in ORBIT_CHARACTERISTICS"
               :key="item.id"
-              class="rounded-2xl border border-white/12 bg-[#07353d]/75 p-4"
+              class="flex items-center gap-2.5 rounded-2xl border border-white/12 bg-[#07353d]/75 px-3.5 py-3"
             >
-              <div class="flex items-center gap-2.5">
-                <span
-                  class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#0a3f48] text-[#81f271]"
-                >
-                  <component
-                    :is="charIcons[item.icon as keyof typeof charIcons] ?? Network"
-                    class="h-4 w-4"
-                    aria-hidden="true"
-                  />
-                </span>
-                <h3 class="text-sm font-semibold text-white">{{ item.title }}</h3>
-              </div>
-              <p class="mt-2 text-xs leading-relaxed text-[#eef8fa]/85">
-                {{ item.description }}
-              </p>
-            </article>
+              <span
+                class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#0a3f48] text-[#81f271]"
+              >
+                <component
+                  :is="charIcons[item.icon as keyof typeof charIcons] ?? Network"
+                  class="h-4 w-4"
+                  aria-hidden="true"
+                />
+              </span>
+              <span class="text-xs font-semibold leading-tight text-white sm:text-sm">
+                {{ item.title.replace(' Intelligence', '') }}
+              </span>
+            </div>
+          </div>
+
+          <div class="mt-7 flex flex-wrap items-center gap-3">
+            <ActionButton variant="primary" to="/orbit">
+              <span>Explore Inshippa Orbit</span>
+              <ArrowRight class="h-4 w-4" aria-hidden="true" />
+            </ActionButton>
           </div>
         </div>
 
         <!-- Right Interactive Orbital Visual -->
-        <div class="lg:col-span-5">
+        <div class="lg:col-span-6">
           <OrbitNetworkVisual compact />
         </div>
       </div>
 
-      <!-- Condensed 7 Specialised Orbit Capabilities -->
-      <div class="mt-10 border-t border-white/10 pt-8">
-        <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
-          <div>
-            <p class="text-xs font-semibold uppercase tracking-wider text-[#81f271]">
-              Seven Coordinated Intelligence Capabilities
-            </p>
-            <p class="mt-1 text-sm text-[#b1debe]">
-              Collaborative engines working over shared buyer, supplier, document and payment context.
-            </p>
-          </div>
-          <ActionButton variant="primary" to="/orbit" class="shrink-0">
-            <span>Explore Inshippa Orbit</span>
-            <ArrowRight class="h-4 w-4" aria-hidden="true" />
-          </ActionButton>
-        </div>
-
-        <div class="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-          <article
+      <!-- Condensed 7-Capability Interactive Switcher Bar -->
+      <div class="mt-8 rounded-2xl border border-white/10 bg-[#07353d]/55 p-4 md:p-5">
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Orbit seven capabilities">
+          <button
             v-for="cap in ORBIT_CAPABILITIES"
             :key="cap.id"
-            class="flex flex-col justify-between rounded-2xl border border-white/12 bg-[#07353d]/60 p-4 transition hover:border-[#81f271]/45"
+            type="button"
+            role="tab"
+            :aria-selected="activeCapId === cap.id"
+            class="inline-flex items-center gap-1.5 rounded-full border px-3 py-1.5 text-xs font-semibold transition"
+            :class="
+              activeCapId === cap.id
+                ? 'border-[#81f271] bg-[#81f271] text-[#032329]'
+                : 'border-white/15 bg-[#032329]/75 text-[#eef8fa] hover:border-[#81f271]/50'
+            "
+            @click="activeCapId = cap.id"
           >
-            <div>
-              <div class="flex items-center justify-between gap-2">
-                <span
-                  class="flex h-8 w-8 items-center justify-center rounded-full bg-[#0a3f48] text-[#81f271]"
-                >
-                  <component
-                    :is="capIcons[cap.icon as keyof typeof capIcons] ?? Sparkles"
-                    class="h-4 w-4"
-                    aria-hidden="true"
-                  />
-                </span>
-                <span class="font-mono text-[11px] font-semibold text-[#b1debe]">
-                  {{ cap.code }} · {{ cap.statusBadge.split('·')[0]?.trim() }}
-                </span>
-              </div>
-              <h3 class="mt-3 text-sm font-semibold text-white">{{ cap.shortTitle }}</h3>
-              <p class="mt-1 text-xs leading-relaxed text-[#eef8fa]/80">
-                {{ cap.description }}
-              </p>
-            </div>
-          </article>
+            <component
+              :is="capIcons[cap.icon as keyof typeof capIcons] ?? Sparkles"
+              class="h-3.5 w-3.5"
+              aria-hidden="true"
+            />
+            <span>{{ cap.shortTitle }}</span>
+          </button>
+        </div>
 
+        <div class="mt-3.5 flex flex-col justify-between gap-3 border-t border-white/10 pt-3.5 sm:flex-row sm:items-center">
+          <p class="text-xs leading-relaxed text-[#eef8fa]/90 sm:text-sm">
+            <strong class="text-[#81f271]">{{ activeCap.title }}:</strong>
+            {{ activeCap.description }}
+          </p>
           <RouterLink
-            to="/orbit"
-            class="flex flex-col justify-between rounded-2xl border border-[#81f271]/40 bg-[#0a3f48]/85 p-4 text-left transition hover:bg-[#0a3f48]"
+            to="/orbit#orbit-capabilities"
+            class="inline-flex shrink-0 items-center gap-1 text-xs font-semibold text-[#81f271] underline underline-offset-4 hover:text-white"
           >
-            <div>
-              <span class="text-xs font-bold uppercase tracking-wider text-[#81f271]">
-                Architecture & Live Scenarios
-              </span>
-              <h3 class="mt-2 text-base font-semibold text-white">
-                See how the Orbit orchestrator connects all seven capabilities
-              </h3>
-              <p class="mt-1.5 text-xs leading-relaxed text-[#b1debe]">
-                Inspect the 7-stage Nigeria–China workflow & proactive trade alerts.
-              </p>
-            </div>
-            <span class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-[#81f271]">
-              <span>Go to /orbit</span>
-              <ArrowRight class="h-3.5 w-3.5" aria-hidden="true" />
-            </span>
+            <span>Details</span>
+            <ArrowRight class="h-3.5 w-3.5" aria-hidden="true" />
           </RouterLink>
         </div>
       </div>

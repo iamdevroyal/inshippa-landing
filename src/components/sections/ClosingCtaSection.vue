@@ -22,9 +22,8 @@ const { setRevealRef, isRevealed } = useScrollReveal()
       <h2 class="type-display-closing text-white">
         READY TO CONNECT YOUR WORLD OF TRADE?
       </h2>
-      <p class="type-hero-subtitle mx-auto mt-5 max-w-[640px] text-[#b1debe]">
-        Bring your suppliers, international purchases and cross-border trade workflows into one
-        connected platform.
+      <p class="type-hero-subtitle mx-auto mt-4 max-w-[580px] text-[#b1debe]">
+        Coordinate suppliers, trade records, payments and Orbit intelligence in one place.
       </p>
 
       <div class="mt-8 flex flex-wrap items-center justify-center gap-3.5">

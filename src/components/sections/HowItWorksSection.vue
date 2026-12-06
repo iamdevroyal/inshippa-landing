@@ -37,8 +37,7 @@ function nextStep() {
           FROM SOURCING TO SETTLEMENT. ONE CONNECTED WORKFLOW.
         </h2>
         <p class="type-body-lg mt-4 text-[#1f5862]">
-          Follow every stage of an international purchase from initial supplier engagement through
-          quotations, eligible payment coordination and fulfilment tracking.
+          Follow every stage from supplier engagement and quotes to eligible payouts and tracking.
         </p>
 
         <!-- Desktop & Tablet Accordion (Neema Dynamic Routing pattern) -->

@@ -62,25 +62,25 @@ export const HERO_CAPABILITY_CARDS: CapabilityHighlight[] = [
   {
     id: 'supplier-network',
     title: 'Supplier Network',
-    description: 'Discover opt-in public suppliers or bring trusted trading partners into one workspace.',
+    description: 'Invite existing partners or discover public suppliers.',
     icon: 'globe',
   },
   {
     id: 'multi-supplier-sourcing',
     title: 'Deal Arena & Orbit',
-    description: 'Run private multi-supplier sourcing with Orbit quote analysis and spec comparison.',
+    description: 'Compare multi-supplier quotes in private lanes.',
     icon: 'git-branch',
   },
   {
     id: 'cross-border-payments',
-    title: 'Financial Infrastructure',
-    description: 'Coordinate eligible cross-border supplier payments with Orbit invoice matching.',
+    title: 'Cross-Border Pay',
+    description: 'Coordinate eligible payouts matched to invoices.',
     icon: 'arrow-left-right',
   },
   {
     id: 'trade-visibility',
-    title: 'Trade Management',
-    description: 'Connect trade documents, risk checks and fulfilment tracking powered by Orbit.',
+    title: 'Trade Records',
+    description: 'Orders, documents and tracking in one place.',
     icon: 'file-check',
   },
 ]
@@ -88,43 +88,43 @@ export const HERO_CAPABILITY_CARDS: CapabilityHighlight[] = [
 export const PLATFORM_BENTO_CARDS: BentoCard[] = [
   {
     id: 'bento-supplier-network',
-    eyebrow: 'Existing Suppliers First · Orbit Sourcing',
+    eyebrow: 'Orbit Sourcing',
     title: 'Supplier Network',
     description:
-      'Invite existing suppliers privately or browse opt-in public discovery. Orbit Sourcing Intelligence helps interpret buyer needs and surface relevant supplier capabilities while listing, verification and eligibility stay separate.',
+      'Work with existing partners privately or explore opt-in profiles matched by Orbit.',
     icon: 'users',
     variant: 'dark',
   },
   {
     id: 'bento-deal-arena',
-    eyebrow: 'Private Lanes · Orbit Comparison',
+    eyebrow: 'Private Lanes',
     title: 'Multi-Supplier Deal Arena',
     description:
-      'Engage multiple suppliers in isolated private lanes within one project. Orbit normalises quotations, extracts specifications and flags price variances so you can award full or split orders cleanly.',
+      'Run isolated supplier negotiations while Orbit compares quotes and awards full or split orders.',
     icon: 'layers',
     variant: 'dark',
   },
   {
     id: 'bento-inshippa-pay',
-    title: 'Inshippa Pay + Payment Intelligence',
+    title: 'Inshippa Pay',
     description:
-      'Coordinate eligible cross-border supplier payments linked directly to orders, while Orbit validates invoice totals, checks beneficiary consistency and monitors payout status.',
+      'Coordinate eligible cross-border payouts with Orbit invoice matching and status checks.',
     icon: 'wallet',
     variant: 'lime',
   },
   {
     id: 'bento-trade-records',
-    title: 'Trade Records + Document Intelligence',
+    title: 'Trade Records',
     description:
-      'Keep quotations, purchase orders and shipping paperwork aligned. Orbit extracts structured bilingual (EN/ZH) fields, classifies files and tracks document versions.',
+      'Organise POs, invoices and shipping docs with multilingual EN/ZH extraction.',
     icon: 'folder-kanban',
     variant: 'mint-mid',
   },
   {
     id: 'bento-controlled-rollout',
-    title: 'Proactive Intelligence & Concierge',
+    title: 'Orbit Oversight',
     description:
-      'Move beyond fragmented spreadsheets. Orbit watches for missing shipping docs, revised invoices and discrepancy flags—surfacing recommendations under human approval.',
+      'Surface missing shipping paperwork, revised invoices and mismatches under human control.',
     icon: 'check-circle',
     variant: 'mint-pale',
   },
@@ -133,47 +133,47 @@ export const PLATFORM_BENTO_CARDS: BentoCard[] = [
 export const WORKFLOW_STEPS: WorkflowStep[] = [
   {
     number: '01',
-    title: 'Connect with suppliers',
+    title: 'Connect suppliers',
     summary: '',
     detail:
-      'Start with the suppliers you already trust via private invitation, or browse opt-in public supplier profiles while keeping verification and payment eligibility clearly separated.',
+      'Invite partners you already trade with or browse opt-in public supplier profiles.',
     artifactLabel: 'Supplier Directory & Private Invite',
-    statusBadge: 'Existing or Public Supplier',
+    statusBadge: 'Existing or Public',
   },
   {
     number: '02',
-    title: 'Organise & structure your purchase',
+    title: 'Structure purchase',
     summary: '',
     detail:
-      'Capture product specifications, quantities and timelines inside one parent sourcing project while Orbit Document Intelligence structures uploaded quotes and files.',
-    artifactLabel: 'Parent Project #SP-104 · Orbit Extraction',
+      'Set product specs and timelines while Orbit structures uploaded quotes and files.',
+    artifactLabel: 'Project #SP-104 · Orbit Extract',
     statusBadge: 'Specification Ready',
   },
   {
     number: '03',
-    title: 'Compare offers & spot discrepancies',
+    title: 'Compare in private lanes',
     summary: '',
     detail:
-      'Receive supplier quotations inside isolated private lanes. Orbit compares unit terms, normalises specs and flags price or invoice anomalies before full or split award.',
-    artifactLabel: 'Deal Arena + Orbit Comparison',
+      'Compare isolated supplier offers side by side and award one or multiple suppliers.',
+    artifactLabel: 'Deal Arena Comparison',
     statusBadge: 'Split or Full Award',
   },
   {
     number: '04',
-    title: 'Coordinate eligible payments',
+    title: 'Coordinate payment',
     summary: '',
     detail:
-      'Obtain an available payment quote where corridor rules are satisfied. Orbit Payment Intelligence validates invoice-to-order totals and beneficiary consistency.',
-    artifactLabel: 'Route Quote & Orbit Validation',
-    statusBadge: 'Eligible Route Workflow',
+      'Match approved invoices to eligible payout routes with upfront FX and fee clarity.',
+    artifactLabel: 'Route Quote & Match Check',
+    statusBadge: 'Eligible Workflow',
   },
   {
     number: '05',
-    title: 'Follow fulfilment & analytics',
+    title: 'Follow settlement',
     summary: '',
     detail:
-      'Track payment progress, reconcile packing lists against orders and turn completed supplier cycles into clearer procurement analytics.',
-    artifactLabel: 'Linked Order & Orbit Insights',
+      'Keep payment confirmations, shipping records and analytics linked to every order.',
+    artifactLabel: 'Linked Order & Orbit Log',
     statusBadge: 'End-to-End Record',
   },
 ]
@@ -249,59 +249,51 @@ export const ACCOUNT_EXPERIENCES: AccountExperience[] = [
     type: 'personal',
     badge: 'Account Type 01',
     title: 'Personal',
-    subtitle:
-      'For individuals and smaller-scale buyers sourcing products directly and coordinating international supplier purchases.',
+    subtitle: 'Direct international purchases for individuals, without procurement complexity.',
     highlights: [
-      'Discover public suppliers or connect with suppliers you already know outside the marketplace',
-      'Send product enquiries and request clear supplier quotations',
-      'Organise personal international purchases with linked documents',
-      'Coordinate eligible payment workflows and keep full purchase history',
+      'Known & public suppliers',
+      'Direct enquiries & quotes',
+      'Eligible payment tracking',
     ],
-    ctaLabel: 'Explore Personal Workflow',
+    ctaLabel: 'Explore Personal',
   },
   {
     type: 'business',
     badge: 'Account Type 02',
     title: 'Business',
-    subtitle:
-      'For companies and commercial buyers managing recurring supplier relationships, team approvals and multi-supplier sourcing.',
+    subtitle: 'Commercial sourcing, multi-supplier Deal Arena and team workflows.',
     highlights: [
-      'Structured Supplier Network management and Business verification (KYB) workflows',
-      'Multi-Supplier Deal Arena with private supplier lanes and split awards',
-      'Team roles, internal purchase approvals and consolidated sourcing visibility',
-      'Supplier-specific orders, connected payment records, documents and reporting',
+      'Business KYB & Supplier Network',
+      'Deal Arena split awards',
+      'Team approvals & Orbit analytics',
     ],
-    ctaLabel: 'Explore Business Workflow',
+    ctaLabel: 'Explore Business',
   },
 ]
 
 export const TRUST_PILLARS: TrustPillar[] = [
   {
     id: 'verification-distinctions',
-    title: 'Separate Listing, Verification & Eligibility',
-    description:
-      'Public supplier visibility is opt-in and never implies guaranteed authenticity, product quality, stock or payment eligibility.',
+    title: 'Separate Statuses',
+    description: 'Supplier listing, verification and payment eligibility remain distinct.',
     icon: 'badge-check',
   },
   {
     id: 'connected-records',
-    title: 'Connected Transaction & Payment Visibility',
-    description:
-      'Track each supplier order alongside its linked payment status, beneficiary checks and fulfilment milestones.',
+    title: 'Payment Visibility',
+    description: 'Link every supplier order to payout status and beneficiary checks.',
     icon: 'activity',
   },
   {
     id: 'document-organisation',
-    title: 'Organised Trade Documentation',
-    description:
-      'Keep quotations, proforma invoices, purchase orders and supporting trade records attached to the exact transaction.',
+    title: 'Verified Paperwork',
+    description: 'Attach quotes, proforma invoices and POs directly to each trade.',
     icon: 'file-stack',
   },
   {
     id: 'controlled-access',
-    title: 'Compliance Workflows & Controlled Access',
-    description:
-      'Supplier lanes, quotations and sensitive commercial documents remain isolated to authorised participants.',
+    title: 'Private Lane Control',
+    description: 'Isolate supplier quotes and files with Orbit discrepancy flags.',
     icon: 'lock',
   },
 ]
