@@ -50,9 +50,20 @@ export interface DealArenaLane {
   privateNote: string
 }
 
+export interface TradeCountryOption {
+  name: string
+  defaultCurrency: string
+}
+
+export interface TradeCurrencyOption {
+  code: string
+  label: string
+}
+
 export interface TradeRoutePreset {
   id: string
   corridorLabel: string
+  originMarket: string
   originCurrency: string
   destinationMarket: string
   settlementCurrency: string
