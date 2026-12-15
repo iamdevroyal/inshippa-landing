@@ -233,13 +233,13 @@ const stickyNavClasses = computed(() =>
 
     <!-- Desktop Account Actions -->
     <div class="hidden shrink-0 items-center gap-2.5 md:flex">
-      <button
+      <!-- <button
         type="button"
         class="type-nav rounded-full px-4 py-2 text-white/90 transition hover:bg-white/10 hover:text-white"
         @click="emit('openAuth', 'login')"
       >
         Log in
-      </button>
+      </button> -->
       <ActionButton variant="primary" @click="emit('openAuth', 'signup')">
         Get Started
       </ActionButton>
@@ -309,13 +309,13 @@ const stickyNavClasses = computed(() =>
       </nav>
 
       <div class="flex shrink-0 items-center gap-2">
-        <button
+        <!-- <button
           type="button"
           class="hidden rounded-full px-3.5 py-1.5 text-sm font-semibold text-white/90 transition hover:bg-white/10 hover:text-white md:inline-flex"
           @click="emit('openAuth', 'login')"
         >
           Log in
-        </button>
+        </button> -->
         <ActionButton variant="primary" class="hidden md:inline-flex" @click="emit('openAuth', 'signup')">
           Get Started
         </ActionButton>

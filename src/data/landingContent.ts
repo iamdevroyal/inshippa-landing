@@ -67,13 +67,13 @@ export const HERO_CAPABILITY_CARDS: CapabilityHighlight[] = [
   },
   {
     id: 'multi-supplier-sourcing',
-    title: 'Deal Arena & Orbit',
+    title: 'Deal Arena',
     description: 'Compare multi-supplier quotes in private lanes.',
     icon: 'git-branch',
   },
   {
     id: 'cross-border-payments',
-    title: 'Cross-Border Pay',
+    title: 'Supplier Payment',
     description: 'Coordinate eligible payouts matched to invoices.',
     icon: 'arrow-left-right',
   },

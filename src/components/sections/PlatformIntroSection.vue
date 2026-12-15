@@ -119,7 +119,7 @@ function cardClass(variant: string) {
     <div class="px-1 pt-2 md:px-2 md:pt-4">
       <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
         <div class="max-w-[540px]">
-          <h2 class="type-h2 text-[#0a3f48]">HOW INSHIPPA WORKS FOR YOU.</h2>
+          <h2 class="type-h2 text-[#0a3f48]">HOW INSHIPPA WORKS.</h2>
           <p class="type-body-lg mt-2.5 text-[#2b5c64]">
             Trade coordination, eligible payments and Orbit intelligence in one connected flow.
           </p>
